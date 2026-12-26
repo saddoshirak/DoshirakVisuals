@@ -1,0 +1,24 @@
+
+{
+  "namespace": "start",
+  "start_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "dv_background": {
+              "type": "image",
+              "texture": "textures/ui/dv_background",
+              "size": ["100%", "100%"],
+              "anchor_from": "center",
+              "anchor_to": "center",
+              "layer": -1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
