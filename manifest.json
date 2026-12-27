@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals v1.0.5 — BETA",
-    "description": "v1.0.5 | Amethyst XP bottles, orbs and sparks | Doshirak Studio",
+    "name": "DoshirakVisuals v1.0.6 — BETA",
+    "description": "v1.0.6 | Violet glass inventory and crafting UI | Doshirak Studio",
     "uuid": "8b7a21f4-6d93-4c82-a175-92e8b3d640fc",
     "version": [
       1,
       0,
-      5
+      6
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        5
+        6
       ]
     }
   ]
