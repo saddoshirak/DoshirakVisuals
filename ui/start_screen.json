@@ -14,5 +14,93 @@
   },
   "start_screen": {
     "$screen_bg_content": "start.dv_background"
+  },
+  "dv_neon_button_state": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "clips_children": false,
+    "controls": [
+      {
+        "dv_glow": {
+          "type": "custom",
+          "renderer": "gradient_renderer",
+          "anchor_from": "top_middle",
+          "anchor_to": "bottom_middle",
+          "size": [
+            "100% + 8px",
+            8
+          ],
+          "offset": [
+            0,
+            -2
+          ],
+          "layer": 0,
+          "color1": [
+            0.7,
+            0.12,
+            1,
+            0.85
+          ],
+          "color2": [
+            0.43,
+            0.04,
+            0.92,
+            0
+          ]
+        }
+      },
+      {
+        "original_button@common_buttons.new_ui_button_panel": {
+          "layer": 1
+        }
+      },
+      {
+        "dv_neon_edge": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.75,
+            0.25,
+            1
+          ],
+          "alpha": 0.95,
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "size": [
+            "100% - 5px",
+            1
+          ],
+          "offset": [
+            0,
+            -1
+          ],
+          "layer": 8
+        }
+      }
+    ]
+  },
+  "main_button": {
+    "$button_state_panel": "start.dv_neon_button_state"
+  },
+  "main_button_dark": {
+    "$button_state_panel": "start.dv_neon_button_state"
+  },
+  "main_content_button": {
+    "$button_state_panel": "start.dv_neon_button_state"
+  },
+  "play_button": {
+    "$button_state_panel": "start.dv_neon_button_state"
+  },
+  "settings_button": {
+    "$button_state_panel": "start.dv_neon_button_state"
+  },
+  "store_button": {
+    "$button_state_panel": "start.dv_neon_button_state"
+  },
+  "error_store_button": {
+    "$button_state_panel": "start.dv_neon_button_state"
   }
 }
