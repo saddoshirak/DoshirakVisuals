@@ -1,24 +1,18 @@
-
 {
   "namespace": "start",
+  "dv_background": {
+    "type": "image",
+    "texture": "textures/ui/dv_background",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "fill": true,
+    "keep_ratio": false
+  },
   "start_screen": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "dv_background": {
-              "type": "image",
-              "texture": "textures/ui/dv_background",
-              "size": ["100%", "100%"],
-              "anchor_from": "center",
-              "anchor_to": "center",
-              "layer": -1
-            }
-          }
-        ]
-      }
-    ]
+    "$screen_bg_content": "start.dv_background"
   }
 }
