@@ -1,0 +1,46 @@
+{
+  "namespace": "hud",
+  "full_progress_bar": {
+    "texture": "textures/ui/dv_loading_full",
+    "uv": [
+      36,
+      32
+    ],
+    "uv_size": [
+      728,
+      64
+    ],
+    "base_size": [
+      800,
+      128
+    ],
+    "keep_ratio": false
+  },
+  "empty_progress_bar": {
+    "texture": "textures/ui/dv_loading_empty",
+    "uv": [
+      36,
+      32
+    ],
+    "uv_size": [
+      728,
+      64
+    ],
+    "base_size": [
+      800,
+      128
+    ],
+    "keep_ratio": false
+  },
+  "progress_bar_nub": {
+    "alpha": 0,
+    "propagate_alpha": false
+  },
+  "progress_text_label": {
+    "color": [
+      0.82,
+      0.46,
+      1
+    ]
+  }
+}
