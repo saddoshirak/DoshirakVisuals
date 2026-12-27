@@ -1,18 +1,29 @@
-
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals",
-    "description": "Beautiful Visuals & PvP Resource Pack by Doshirak",
+    "name": "DoshirakVisuals v1.0.2 — BETA",
+    "description": "v1.0.2 | Main menu background fix | Doshirak Studio",
     "uuid": "8b7a21f4-6d93-4c82-a175-92e8b3d640fc",
-    "version": [1, 0, 1],
-    "min_engine_version": [1, 16, 0]
+    "version": [
+      1,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      0
+    ]
   },
   "modules": [
     {
       "type": "resources",
       "uuid": "3f9c624a-81b7-4e50-9d23-c7a6f812b045",
-      "version": [1, 0, 1]
+      "version": [
+        1,
+        0,
+        2
+      ]
     }
   ]
 }
