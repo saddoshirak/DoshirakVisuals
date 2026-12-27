@@ -1,0 +1,151 @@
+{
+  "namespace": "crafting",
+  "dv_glass_bg": {
+    "type": "image",
+    "texture": "textures/ui/White",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "color": [
+      0.79,
+      0.64,
+      0.98
+    ],
+    "alpha": 0.53,
+    "propagate_alpha": false,
+    "controls": [
+      {
+        "dv_top_edge": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.7,
+            0.32,
+            1
+          ],
+          "alpha": 0.82,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "size": [
+            "100%",
+            1
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "dv_bottom_edge": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.7,
+            0.32,
+            1
+          ],
+          "alpha": 0.82,
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "size": [
+            "100%",
+            1
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "dv_left_edge": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.7,
+            0.32,
+            1
+          ],
+          "alpha": 0.82,
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "size": [
+            1,
+            "100%"
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "dv_right_edge": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.7,
+            0.32,
+            1
+          ],
+          "alpha": 0.82,
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "size": [
+            1,
+            "100%"
+          ],
+          "layer": 1
+        }
+      }
+    ]
+  },
+  "inventory_screen": {
+    "$screen_background_alpha": 0.15
+  },
+  "crafting_screen": {
+    "$screen_background_alpha": 0.15
+  },
+  "player_inventory": {
+    "modifications": [
+      {
+        "control_name": "common_panel",
+        "operation": "replace",
+        "value": {
+          "common_panel@common.common_panel": {
+            "$dialog_background": "crafting.dv_glass_bg",
+            "$show_close_button": false,
+            "offset": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "recipe_book": {
+    "modifications": [
+      {
+        "control_name": "bg",
+        "operation": "replace",
+        "value": {
+          "bg@common.common_panel": {
+            "$dialog_background": "crafting.dv_glass_bg",
+            "$show_close_button": false,
+            "layer": 8
+          }
+        }
+      }
+    ]
+  },
+  "creative_hotbar_panel/creative_hotbar_background": {
+    "alpha": 0.53,
+    "propagate_alpha": false
+  },
+  "cell_image_classic": {
+    "alpha": 0.62
+  },
+  "cell_image_normal": {
+    "alpha": 0.62
+  },
+  "cell_image_darkgrey": {
+    "alpha": 0.62
+  },
+  "cell_image_recipe_default": {
+    "alpha": 0.72
+  }
+}
