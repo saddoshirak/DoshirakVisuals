@@ -1,0 +1,61 @@
+{
+  "namespace": "progress",
+  "fancy_progress_loading_bars": {
+    "size": [
+      "90%",
+      "16%x"
+    ],
+    "controls": [
+      {
+        "dv_loading_empty": {
+          "type": "image",
+          "texture": "textures/ui/dv_loading_empty",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 1,
+          "keep_ratio": false
+        }
+      },
+      {
+        "dv_loading_full": {
+          "type": "image",
+          "texture": "textures/ui/dv_loading_full",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 2,
+          "keep_ratio": false,
+          "clip_direction": "left",
+          "clip_pixelperfect": false,
+          "bindings": [
+            {
+              "binding_name": "#loading_bar_percentage",
+              "binding_name_override": "#clip_ratio"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#loading_bar_visible",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+  "progress_bar": {
+    "primary_color": [
+      0.72,
+      0.22,
+      1,
+      1
+    ]
+  }
+}
