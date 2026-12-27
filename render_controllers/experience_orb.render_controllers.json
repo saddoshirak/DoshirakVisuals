@@ -1,0 +1,33 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.experience_orb": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "overlay_color": {
+        "r": "0.78 + math.sin(query.life_time * 8.0) * 0.12",
+        "g": "0.18",
+        "b": "1.0",
+        "a": "0.22"
+      },
+      "ignore_lighting": true,
+      "uv_anim": {
+        "offset": [
+          "variable.u",
+          "variable.v"
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      }
+    }
+  }
+}
