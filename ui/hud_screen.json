@@ -332,13 +332,63 @@
         }
       },
       {
-        "dv_scripts_tab": {
+        "dv_settings_tab": {
           "type": "panel",
           "anchor_from": "top_left",
           "anchor_to": "top_left",
           "offset": [
             8,
             89
+          ],
+          "size": [
+            82,
+            22
+          ],
+          "controls": [
+            {
+              "toggle@common_toggles.dark_text_toggle": {
+                "$button_text": "Настройки",
+                "$toggle_name": "dv_tabs",
+                "$toggle_view_binding_name": "dv_settings_state",
+                "$toggle_binding_type": "none",
+                "$default_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$hover_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$default_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$hover_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$radio_toggle_group": true,
+                "$toggle_group_forced_index": 3,
+                "$toggle_group_default_selected": 0,
+                "$toggle_default_state": false
+              }
+            }
+          ],
+          "layer": 5
+        }
+      },
+      {
+        "dv_scripts_tab": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            8,
+            114
           ],
           "size": [
             82,
@@ -3513,6 +3563,227 @@
                 "offset": [
                   4,
                   79
+                ],
+                "layer": 3
+              }
+            }
+          ]
+        }
+      },
+      {
+        "dv_settings_content": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            99,
+            33
+          ],
+          "size": [
+            "100% - 104px",
+            "100% - 38px"
+          ],
+          "layer": 5,
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_settings_state",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible",
+              "binding_condition": "always"
+            }
+          ],
+          "controls": [
+            {
+              "title": {
+                "type": "label",
+                "text": "Экран и инвентарь",
+                "localize": false,
+                "color": [
+                  0.76,
+                  0.47,
+                  1
+                ],
+                "font_scale_factor": 1,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  3
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "world_title": {
+                "type": "label",
+                "text": "Яркость мира",
+                "localize": false,
+                "color": [
+                  1,
+                  0.61,
+                  0.2
+                ],
+                "font_scale_factor": 0.86,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  19
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "world_hint": {
+                "type": "label",
+                "text": "Настройки игры → Видео → Яркость",
+                "localize": false,
+                "color": [
+                  0.83,
+                  0.76,
+                  0.95
+                ],
+                "font_scale_factor": 0.7,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  31
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "inv_title": {
+                "type": "label",
+                "text": "Фон инвентаря",
+                "localize": false,
+                "color": [
+                  1,
+                  0.61,
+                  0.2
+                ],
+                "font_scale_factor": 0.86,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  47
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "transparency": {
+                "type": "label",
+                "text": "$dv_transparency_label",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.77,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  59
+                ],
+                "layer": 3,
+                "$dv_transparency_label|default": "Прозрачность: 0%"
+              }
+            },
+            {
+              "brightness": {
+                "type": "label",
+                "text": "$dv_brightness_label",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.77,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  71
+                ],
+                "layer": 3,
+                "$dv_brightness_label|default": "Яркость фона: 100%"
+              }
+            },
+            {
+              "profile_hint": {
+                "type": "label",
+                "text": "Смена: пак Display Settings",
+                "localize": false,
+                "color": [
+                  0.83,
+                  0.76,
+                  0.95
+                ],
+                "font_scale_factor": 0.71,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  84
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "hint": {
+                "type": "label",
+                "text": "Предметы остаются читаемыми",
+                "localize": false,
+                "color": [
+                  0.83,
+                  0.76,
+                  0.95
+                ],
+                "font_scale_factor": 0.68,
+                "size": [
+                  "100% - 8px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  96
                 ],
                 "layer": 3
               }

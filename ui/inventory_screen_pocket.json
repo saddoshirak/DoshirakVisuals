@@ -7,12 +7,8 @@
       "100%",
       "100%"
     ],
-    "color": [
-      1,
-      1,
-      1
-    ],
-    "alpha": 1,
+    "color": "$dv_inventory_tint",
+    "alpha": "$dv_inventory_alpha",
     "propagate_alpha": false,
     "controls": [
       {
@@ -92,7 +88,13 @@
         }
       }
     ],
-    "keep_ratio": false
+    "keep_ratio": false,
+    "$dv_inventory_alpha|default": 1,
+    "$dv_inventory_tint|default": [
+      1,
+      1,
+      1
+    ]
   },
   "inventory_screen_pocket": {
     "$screen_background_alpha": 0.04

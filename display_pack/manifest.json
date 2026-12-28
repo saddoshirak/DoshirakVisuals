@@ -1,0 +1,131 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "DoshirakVisuals — Display Settings v1.0.12",
+    "description": "Independent inventory background transparency and brightness; enable above DV packs",
+    "uuid": "b34a90de-d53c-4c9e-973e-8afe4ec7c548",
+    "version": [
+      1,
+      0,
+      12
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c4d08ea7-79d2-4ff6-a2a3-9a53b6679ec9",
+      "version": [
+        1,
+        0,
+        12
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "t0_b100",
+      "name": "Прозр. 0% | Ярк. 100%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t0_b75",
+      "name": "Прозр. 0% | Ярк. 75%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t0_b50",
+      "name": "Прозр. 0% | Ярк. 50%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t0_b25",
+      "name": "Прозр. 0% | Ярк. 25%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t25_b100",
+      "name": "Прозр. 25% | Ярк. 100%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t25_b75",
+      "name": "Прозр. 25% | Ярк. 75%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t25_b50",
+      "name": "Прозр. 25% | Ярк. 50%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t25_b25",
+      "name": "Прозр. 25% | Ярк. 25%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t50_b100",
+      "name": "Прозр. 50% | Ярк. 100%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t50_b75",
+      "name": "Прозр. 50% | Ярк. 75%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t50_b50",
+      "name": "Прозр. 50% | Ярк. 50%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t50_b25",
+      "name": "Прозр. 50% | Ярк. 25%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t75_b100",
+      "name": "Прозр. 75% | Ярк. 100%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t75_b75",
+      "name": "Прозр. 75% | Ярк. 75%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t75_b50",
+      "name": "Прозр. 75% | Ярк. 50%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t75_b25",
+      "name": "Прозр. 75% | Ярк. 25%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t100_b100",
+      "name": "Прозр. 100% | Ярк. 100%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t100_b75",
+      "name": "Прозр. 100% | Ярк. 75%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t100_b50",
+      "name": "Прозр. 100% | Ярк. 50%",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "t100_b25",
+      "name": "Прозр. 100% | Ярк. 25%",
+      "memory_tier": 1
+    }
+  ]
+}

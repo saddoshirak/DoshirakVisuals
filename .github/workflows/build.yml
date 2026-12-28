@@ -9,13 +9,15 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Build main MCPACK and independent inventory pack
+      - name: Build DV and companion packs
         run: |
           mkdir -p dist
-          zip -r dist/DoshirakVisuals.mcpack . -x ".git/*" ".github/*" "dist/*" "README.md" "inventory_pack/*" "inventory_pack/"
+          zip -r dist/DoshirakVisuals.mcpack . -x ".git/*" ".github/*" "dist/*" "README.md" "inventory_pack/*" "inventory_pack/" "display_pack/*" "display_pack/"
           (cd inventory_pack && zip -r ../dist/DoshirakInventory.mcpack .)
+          (cd display_pack && zip -r ../dist/DoshirakDisplay.mcpack .)
           unzip -tq dist/DoshirakVisuals.mcpack
           unzip -tq dist/DoshirakInventory.mcpack
+          unzip -tq dist/DoshirakDisplay.mcpack
       - name: Upload DoshirakVisuals
         uses: actions/upload-artifact@v4
         with:

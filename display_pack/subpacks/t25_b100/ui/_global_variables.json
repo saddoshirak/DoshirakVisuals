@@ -1,0 +1,10 @@
+{
+  "$dv_inventory_alpha": 0.75,
+  "$dv_inventory_tint": [
+    1,
+    1,
+    1
+  ],
+  "$dv_transparency_label": "Прозрачность: 25%",
+  "$dv_brightness_label": "Яркость фона: 100%"
+}
