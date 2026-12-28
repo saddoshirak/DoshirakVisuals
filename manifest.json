@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals v1.0.7 — BETA",
-    "description": "v1.0.7 | In-world DV menu, SCRIPTS code, vanilla-sized purple XP orbs",
+    "name": "DoshirakVisuals v1.0.8 — BETA",
+    "description": "v1.0.8 | 12 potion effect icons, in-world DV menu and purple XP",
     "uuid": "8b7a21f4-6d93-4c82-a175-92e8b3d640fc",
     "version": [
       1,
       0,
-      7
+      8
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        7
+        8
       ]
     }
   ]
