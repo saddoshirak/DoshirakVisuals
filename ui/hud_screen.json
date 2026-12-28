@@ -415,145 +415,292 @@
           ],
           "controls": [
             {
-              "dv_title": {
+              "dv_sky_title": {
                 "type": "label",
-                "text": "Визуалы",
+                "text": "Небо",
                 "localize": false,
                 "color": [
-                  0.73,
-                  0.42,
+                  0.79,
+                  0.53,
                   1
                 ],
-                "font_scale_factor": 1.1,
+                "font_scale_factor": 1.05,
                 "size": [
-                  "100% - 12px",
+                  "100% - 8px",
                   12
                 ],
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  4
+                  3
                 ],
                 "layer": 3
               }
             },
             {
-              "dv_sky": {
-                "type": "label",
-                "text": "Небо — в разработке",
-                "localize": false,
-                "color": [
-                  0.96,
-                  0.91,
-                  1
-                ],
-                "font_scale_factor": 0.86,
-                "size": [
-                  "100% - 12px",
-                  12
-                ],
+              "dv_sky_nebula": {
+                "type": "panel",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  23
+                  17
                 ],
-                "layer": 3
+                "size": [
+                  "100% - 8px",
+                  22
+                ],
+                "layer": 3,
+                "controls": [
+                  {
+                    "bg": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.24,
+                        0.12,
+                        0.37
+                      ],
+                      "alpha": 0.87,
+                      "layer": 0
+                    }
+                  },
+                  {
+                    "preview": {
+                      "type": "image",
+                      "texture": "textures/ui/dv_sky_nebula",
+                      "size": [
+                        43,
+                        20
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "keep_ratio": false,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "name": {
+                      "type": "label",
+                      "text": "Фиолетовая туманность",
+                      "localize": false,
+                      "color": [
+                        0.94,
+                        0.89,
+                        1
+                      ],
+                      "font_scale_factor": 0.78,
+                      "size": [
+                        "100% - 50px",
+                        12
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        48,
+                        5
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             },
             {
-              "dv_inventory": {
-                "type": "label",
-                "text": "Фон: фиолетовое стекло",
-                "localize": false,
-                "color": [
-                  0.96,
-                  0.91,
-                  1
-                ],
-                "font_scale_factor": 0.86,
-                "size": [
-                  "100% - 12px",
-                  12
-                ],
+              "dv_sky_aurora": {
+                "type": "panel",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  40
+                  41
                 ],
-                "layer": 3
+                "size": [
+                  "100% - 8px",
+                  22
+                ],
+                "layer": 3,
+                "controls": [
+                  {
+                    "bg": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.24,
+                        0.12,
+                        0.37
+                      ],
+                      "alpha": 0.87,
+                      "layer": 0
+                    }
+                  },
+                  {
+                    "preview": {
+                      "type": "image",
+                      "texture": "textures/ui/dv_sky_aurora",
+                      "size": [
+                        43,
+                        20
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "keep_ratio": false,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "name": {
+                      "type": "label",
+                      "text": "Северное сияние",
+                      "localize": false,
+                      "color": [
+                        0.94,
+                        0.89,
+                        1
+                      ],
+                      "font_scale_factor": 0.78,
+                      "size": [
+                        "100% - 50px",
+                        12
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        48,
+                        5
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             },
             {
-              "dv_xp": {
-                "type": "label",
-                "text": "Опыт: фиолетовый",
-                "localize": false,
-                "color": [
-                  0.96,
-                  0.91,
-                  1
-                ],
-                "font_scale_factor": 0.86,
-                "size": [
-                  "100% - 12px",
-                  12
-                ],
+              "dv_sky_sunset": {
+                "type": "panel",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  57
+                  65
                 ],
-                "layer": 3
-              }
-            },
-            {
-              "dv_loading": {
-                "type": "label",
-                "text": "Загрузка: DV",
-                "localize": false,
-                "color": [
-                  0.96,
-                  0.91,
-                  1
-                ],
-                "font_scale_factor": 0.86,
                 "size": [
-                  "100% - 12px",
-                  12
+                  "100% - 8px",
+                  22
                 ],
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  4,
-                  74
-                ],
-                "layer": 3
+                "layer": 3,
+                "controls": [
+                  {
+                    "bg": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.24,
+                        0.12,
+                        0.37
+                      ],
+                      "alpha": 0.87,
+                      "layer": 0
+                    }
+                  },
+                  {
+                    "preview": {
+                      "type": "image",
+                      "texture": "textures/ui/dv_sky_sunset",
+                      "size": [
+                        43,
+                        20
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "keep_ratio": false,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "name": {
+                      "type": "label",
+                      "text": "Розовый закат",
+                      "localize": false,
+                      "color": [
+                        0.94,
+                        0.89,
+                        1
+                      ],
+                      "font_scale_factor": 0.78,
+                      "size": [
+                        "100% - 50px",
+                        12
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        48,
+                        5
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             },
             {
-              "dv_hint": {
+              "dv_sky_hint": {
                 "type": "label",
-                "text": "Выбор оформления — позже",
+                "text": "Выбор неба: настройки пака",
                 "localize": false,
                 "color": [
-                  0.81,
+                  0.82,
                   0.7,
                   0.94
                 ],
                 "font_scale_factor": 0.72,
                 "size": [
-                  "100% - 12px",
+                  "100% - 6px",
                   12
                 ],
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  94
+                  91
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_inventory_status": {
+                "type": "label",
+                "text": "Фон: прозрачное стекло",
+                "localize": false,
+                "color": [
+                  0.82,
+                  0.7,
+                  0.94
+                ],
+                "font_scale_factor": 0.72,
+                "size": [
+                  "100% - 6px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  103
                 ],
                 "layer": 3
               }

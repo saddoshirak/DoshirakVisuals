@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals v1.0.8 — BETA",
-    "description": "v1.0.8 | 12 potion effect icons, in-world DV menu and purple XP",
+    "name": "DoshirakVisuals v1.0.9 — BETA",
+    "description": "v1.0.9 | 3 custom skies, DV sky gallery, clearer glass inventory",
     "uuid": "8b7a21f4-6d93-4c82-a175-92e8b3d640fc",
     "version": [
       1,
       0,
-      8
+      9
     ],
     "min_engine_version": [
       1,
@@ -22,8 +22,30 @@
       "version": [
         1,
         0,
-        8
+        9
       ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "vanilla",
+      "name": "Обычное небо",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "nebula",
+      "name": "Фиолетовая туманность",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "aurora",
+      "name": "Северное сияние",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "sunset",
+      "name": "Розовый закат",
+      "memory_tier": 1
     }
   ]
 }

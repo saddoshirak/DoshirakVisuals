@@ -8,11 +8,11 @@
       "100%"
     ],
     "color": [
-      0.79,
-      0.64,
-      0.98
+      0.69,
+      0.49,
+      0.93
     ],
-    "alpha": 0.53,
+    "alpha": 0.2,
     "propagate_alpha": false,
     "controls": [
       {
@@ -24,7 +24,7 @@
             0.32,
             1
           ],
-          "alpha": 0.82,
+          "alpha": 0.67,
           "anchor_from": "top_middle",
           "anchor_to": "top_middle",
           "size": [
@@ -43,7 +43,7 @@
             0.32,
             1
           ],
-          "alpha": 0.82,
+          "alpha": 0.67,
           "anchor_from": "bottom_middle",
           "anchor_to": "bottom_middle",
           "size": [
@@ -62,7 +62,7 @@
             0.32,
             1
           ],
-          "alpha": 0.82,
+          "alpha": 0.67,
           "anchor_from": "left_middle",
           "anchor_to": "left_middle",
           "size": [
@@ -81,7 +81,7 @@
             0.32,
             1
           ],
-          "alpha": 0.82,
+          "alpha": 0.67,
           "anchor_from": "right_middle",
           "anchor_to": "right_middle",
           "size": [
@@ -94,10 +94,10 @@
     ]
   },
   "inventory_screen": {
-    "$screen_background_alpha": 0.15
+    "$screen_background_alpha": 0.04
   },
   "crafting_screen": {
-    "$screen_background_alpha": 0.15
+    "$screen_background_alpha": 0.04
   },
   "player_inventory": {
     "modifications": [
@@ -133,19 +133,19 @@
     ]
   },
   "creative_hotbar_panel/creative_hotbar_background": {
-    "alpha": 0.53,
+    "alpha": 0.2,
     "propagate_alpha": false
   },
   "cell_image_classic": {
-    "alpha": 0.62
+    "alpha": 0.34
   },
   "cell_image_normal": {
-    "alpha": 0.62
+    "alpha": 0.34
   },
   "cell_image_darkgrey": {
-    "alpha": 0.62
+    "alpha": 0.34
   },
   "cell_image_recipe_default": {
-    "alpha": 0.72
+    "alpha": 0.45
   }
 }
