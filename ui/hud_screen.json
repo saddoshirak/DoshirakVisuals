@@ -42,5 +42,862 @@
       0.46,
       1
     ]
+  },
+  "dv_world_ui": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "layer": 100,
+    "controls": [
+      {
+        "dv_open": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            6,
+            36
+          ],
+          "size": [
+            30,
+            21
+          ],
+          "controls": [
+            {
+              "toggle@common_toggles.dark_text_toggle": {
+                "$button_text": "DV",
+                "$toggle_name": "dv_open_menu",
+                "$toggle_view_binding_name": "dv_open_state",
+                "$toggle_binding_type": "none",
+                "$default_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$hover_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$default_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$hover_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ]
+              }
+            }
+          ],
+          "layer": 110
+        }
+      },
+      {
+        "dv_panel@hud.dv_panel": {
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_open_state",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible",
+              "binding_condition": "always"
+            }
+          ],
+          "layer": 100
+        }
+      }
+    ]
+  },
+  "dv_panel": {
+    "type": "input_panel",
+    "size": [
+      "90%",
+      "80%"
+    ],
+    "max_size": [
+      340,
+      174
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "layer": 100,
+    "controls": [
+      {
+        "dv_outer": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.53,
+            0.18,
+            0.78
+          ],
+          "alpha": 1,
+          "propagate_alpha": false,
+          "layer": 0
+        }
+      },
+      {
+        "dv_inner": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.1,
+            0.035,
+            0.17
+          ],
+          "alpha": 0.98,
+          "propagate_alpha": false,
+          "size": [
+            "100% - 2px",
+            "100% - 2px"
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "dv_header": {
+          "type": "label",
+          "text": "DoshirakVisuals",
+          "localize": false,
+          "color": [
+            1,
+            0.59,
+            0.13
+          ],
+          "font_scale_factor": 1.2,
+          "size": [
+            "100% - 12px",
+            12
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            8,
+            5
+          ],
+          "layer": 4
+        }
+      },
+      {
+        "dv_subtitle": {
+          "type": "label",
+          "text": "DV • нажми DV для закрытия",
+          "localize": false,
+          "color": [
+            0.81,
+            0.7,
+            0.94
+          ],
+          "font_scale_factor": 0.73,
+          "size": [
+            "100% - 12px",
+            12
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            8,
+            19
+          ],
+          "layer": 4
+        }
+      },
+      {
+        "dv_sidebar": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [
+            0.18,
+            0.07,
+            0.29
+          ],
+          "alpha": 1,
+          "propagate_alpha": false,
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            5,
+            33
+          ],
+          "size": [
+            88,
+            "100% - 38px"
+          ],
+          "layer": 2
+        }
+      },
+      {
+        "dv_visual_tab": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            8,
+            39
+          ],
+          "size": [
+            82,
+            22
+          ],
+          "controls": [
+            {
+              "toggle@common_toggles.dark_text_toggle": {
+                "$button_text": "Визуалы",
+                "$toggle_name": "dv_tabs",
+                "$toggle_view_binding_name": "dv_visual_state",
+                "$toggle_binding_type": "none",
+                "$default_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$hover_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$default_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$hover_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$radio_toggle_group": true,
+                "$toggle_group_forced_index": 0,
+                "$toggle_group_default_selected": 0,
+                "$toggle_default_state": true
+              }
+            }
+          ],
+          "layer": 5
+        }
+      },
+      {
+        "dv_codes_tab": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            8,
+            64
+          ],
+          "size": [
+            82,
+            22
+          ],
+          "controls": [
+            {
+              "toggle@common_toggles.dark_text_toggle": {
+                "$button_text": "Коды",
+                "$toggle_name": "dv_tabs",
+                "$toggle_view_binding_name": "dv_codes_state",
+                "$toggle_binding_type": "none",
+                "$default_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$hover_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$default_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$hover_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$radio_toggle_group": true,
+                "$toggle_group_forced_index": 1,
+                "$toggle_group_default_selected": 0,
+                "$toggle_default_state": false
+              }
+            }
+          ],
+          "layer": 5
+        }
+      },
+      {
+        "dv_scripts_tab": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            8,
+            89
+          ],
+          "size": [
+            82,
+            22
+          ],
+          "controls": [
+            {
+              "toggle@common_toggles.dark_text_toggle": {
+                "$button_text": "Scripts",
+                "$toggle_name": "dv_tabs",
+                "$toggle_view_binding_name": "dv_scripts_state",
+                "$toggle_binding_type": "none",
+                "$default_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$hover_text_color": [
+                  1,
+                  0.59,
+                  0.13
+                ],
+                "$default_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$hover_checked_text_color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "$radio_toggle_group": true,
+                "$toggle_group_forced_index": 2,
+                "$toggle_group_default_selected": 0,
+                "$toggle_default_state": false
+              }
+            }
+          ],
+          "layer": 5,
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_secret_value",
+              "source_property_name": "(#item_name = 'SCRIPTS')",
+              "target_property_name": "#visible",
+              "binding_condition": "always"
+            }
+          ]
+        }
+      },
+      {
+        "dv_visual_content": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            99,
+            33
+          ],
+          "size": [
+            "100% - 104px",
+            "100% - 38px"
+          ],
+          "layer": 5,
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_visual_state",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible",
+              "binding_condition": "always"
+            }
+          ],
+          "controls": [
+            {
+              "dv_title": {
+                "type": "label",
+                "text": "Визуалы",
+                "localize": false,
+                "color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "font_scale_factor": 1.1,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  4
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_sky": {
+                "type": "label",
+                "text": "Небо — в разработке",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.86,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  23
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_inventory": {
+                "type": "label",
+                "text": "Фон: фиолетовое стекло",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.86,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  40
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_xp": {
+                "type": "label",
+                "text": "Опыт: фиолетовый",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.86,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  57
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_loading": {
+                "type": "label",
+                "text": "Загрузка: DV",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.86,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  74
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_hint": {
+                "type": "label",
+                "text": "Выбор оформления — позже",
+                "localize": false,
+                "color": [
+                  0.81,
+                  0.7,
+                  0.94
+                ],
+                "font_scale_factor": 0.72,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  94
+                ],
+                "layer": 3
+              }
+            }
+          ]
+        }
+      },
+      {
+        "dv_code_content": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            99,
+            33
+          ],
+          "size": [
+            "100% - 104px",
+            "100% - 38px"
+          ],
+          "layer": 5,
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_codes_state",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#visible",
+              "binding_condition": "always"
+            }
+          ],
+          "controls": [
+            {
+              "dv_title": {
+                "type": "label",
+                "text": "Коды",
+                "localize": false,
+                "color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "font_scale_factor": 1.1,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  4
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_prompt": {
+                "type": "label",
+                "text": "Введите секретный код",
+                "localize": false,
+                "color": [
+                  0.81,
+                  0.7,
+                  0.94
+                ],
+                "font_scale_factor": 0.84,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  22
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_code_input@common.text_edit_box": {
+                "size": [
+                  "100% - 8px",
+                  22
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  39
+                ],
+                "$text_box_name": "dv_code_box",
+                "$text_edit_text_control": "dv_secret_value",
+                "$place_holder_text": "Enter code",
+                "max_length": 32,
+                "layer": 5
+              }
+            },
+            {
+              "dv_success": {
+                "type": "label",
+                "text": "DoshirakScripts открыт!",
+                "localize": false,
+                "color": [
+                  0.65,
+                  1,
+                  0.62
+                ],
+                "font_scale_factor": 0.85,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  68
+                ],
+                "layer": 3,
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "dv_secret_value",
+                    "source_property_name": "(#item_name = 'SCRIPTS')",
+                    "target_property_name": "#visible",
+                    "binding_condition": "always"
+                  }
+                ]
+              }
+            },
+            {
+              "dv_invalid": {
+                "type": "label",
+                "text": "Неверный код",
+                "localize": false,
+                "color": [
+                  1,
+                  0.55,
+                  0.58
+                ],
+                "font_scale_factor": 0.83,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  68
+                ],
+                "layer": 3,
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "dv_secret_value",
+                    "source_property_name": "((not (#item_name = '')) and (not (#item_name = 'SCRIPTS')))",
+                    "target_property_name": "#visible",
+                    "binding_condition": "always"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "dv_script_content": {
+          "type": "panel",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            99,
+            33
+          ],
+          "size": [
+            "100% - 104px",
+            "100% - 38px"
+          ],
+          "layer": 5,
+          "property_bag": {
+            "#dv_selected": false,
+            "#dv_unlocked": false
+          },
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_scripts_state",
+              "source_property_name": "#toggle_state",
+              "target_property_name": "#dv_selected",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_control_name": "dv_secret_value",
+              "source_property_name": "(#item_name = 'SCRIPTS')",
+              "target_property_name": "#dv_unlocked",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#dv_selected and #dv_unlocked)",
+              "target_property_name": "#visible",
+              "binding_condition": "always"
+            }
+          ],
+          "controls": [
+            {
+              "dv_title": {
+                "type": "label",
+                "text": "DoshirakScripts",
+                "localize": false,
+                "color": [
+                  0.73,
+                  0.42,
+                  1
+                ],
+                "font_scale_factor": 1.05,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  4
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_line1": {
+                "type": "label",
+                "text": "Меню разблокировано",
+                "localize": false,
+                "color": [
+                  0.96,
+                  0.91,
+                  1
+                ],
+                "font_scale_factor": 0.85,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  24
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_line2": {
+                "type": "label",
+                "text": "Нужен Behavior Pack",
+                "localize": false,
+                "color": [
+                  0.81,
+                  0.7,
+                  0.94
+                ],
+                "font_scale_factor": 0.85,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  44
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_line3": {
+                "type": "label",
+                "text": "Для мира с разрешениями",
+                "localize": false,
+                "color": [
+                  0.81,
+                  0.7,
+                  0.94
+                ],
+                "font_scale_factor": 0.74,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  59
+                ],
+                "layer": 3
+              }
+            },
+            {
+              "dv_line4": {
+                "type": "label",
+                "text": "Функции пока не подключены",
+                "localize": false,
+                "color": [
+                  0.81,
+                  0.7,
+                  0.94
+                ],
+                "font_scale_factor": 0.73,
+                "size": [
+                  "100% - 12px",
+                  12
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  4,
+                  79
+                ],
+                "layer": 3
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "dv_world_ui@hud.dv_world_ui": {}
+          }
+        ]
+      }
+    ]
   }
 }
