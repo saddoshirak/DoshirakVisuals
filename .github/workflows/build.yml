@@ -1,4 +1,3 @@
-
 name: Build DoshirakVisuals
 
 on:
@@ -7,20 +6,18 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Build MCPACK
+      - name: Build main MCPACK and independent inventory pack
         run: |
           mkdir -p dist
-          zip -r dist/DoshirakVisuals.mcpack . \
-            -x ".git/*" ".github/*" \
-            "dist/*" "README.md"
-
+          zip -r dist/DoshirakVisuals.mcpack . -x ".git/*" ".github/*" "dist/*" "README.md" "inventory_pack/*" "inventory_pack/"
+          (cd inventory_pack && zip -r ../dist/DoshirakInventory.mcpack .)
+          unzip -tq dist/DoshirakVisuals.mcpack
+          unzip -tq dist/DoshirakInventory.mcpack
       - name: Upload DoshirakVisuals
         uses: actions/upload-artifact@v4
         with:
           name: DoshirakVisuals
-          path: dist/DoshirakVisuals.mcpack
+          path: dist/*.mcpack

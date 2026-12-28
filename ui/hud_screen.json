@@ -415,472 +415,713 @@
           ],
           "controls": [
             {
-              "dv_sky_title": {
-                "type": "label",
-                "text": "Небо",
-                "localize": false,
-                "color": [
-                  0.79,
-                  0.53,
-                  1
-                ],
-                "font_scale_factor": 1.05,
-                "size": [
-                  "100% - 8px",
-                  12
-                ],
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  4,
-                  2
-                ],
-                "layer": 3
-              }
-            },
-            {
-              "dv_sky_sunset": {
+              "dv_sky_section_tab": {
                 "type": "panel",
+                "size": [
+                  "50% - 3px",
+                  17
+                ],
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
-                  3,
-                  15
+                  2,
+                  0
                 ],
-                "size": [
-                  "33% - 3px",
-                  34
-                ],
-                "layer": 3,
+                "layer": 5,
                 "controls": [
                   {
-                    "border": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.65,
-                        0.32,
-                        0.87
-                      ],
-                      "alpha": 0.95,
-                      "layer": 0
-                    }
-                  },
-                  {
-                    "bg": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.18,
-                        0.07,
-                        0.29
-                      ],
-                      "size": [
-                        "100% - 2px",
-                        "100% - 2px"
-                      ],
-                      "layer": 1
-                    }
-                  },
-                  {
-                    "preview": {
-                      "type": "image",
-                      "texture": "textures/ui/dv_sky_sunset",
-                      "size": [
-                        "100% - 2px",
-                        18
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
+                    "toggle@common_toggles.dark_text_toggle": {
+                      "$button_text": "Небо",
+                      "$toggle_name": "dv_gallery_tabs",
+                      "$toggle_view_binding_name": "dv_sky_page_selected",
+                      "$toggle_binding_type": "none",
+                      "$default_text_color": [
+                        0.88,
+                        0.77,
                         1
                       ],
-                      "keep_ratio": false,
-                      "layer": 2
-                    }
-                  },
-                  {
-                    "name": {
-                      "type": "label",
-                      "text": "Закат",
-                      "localize": false,
-                      "color": [
-                        0.96,
-                        0.91,
-                        1
+                      "$hover_text_color": [
+                        1,
+                        0.59,
+                        0.13
                       ],
-                      "font_scale_factor": 0.65,
-                      "text_alignment": "center",
-                      "size": [
-                        "100% - 2px",
-                        14
+                      "$default_checked_text_color": [
+                        1,
+                        0.59,
+                        0.13
                       ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
-                        19
+                      "$hover_checked_text_color": [
+                        1,
+                        0.59,
+                        0.13
                       ],
-                      "layer": 3
+                      "$radio_toggle_group": true,
+                      "$toggle_group_forced_index": 0,
+                      "$toggle_group_default_selected": 0,
+                      "$toggle_default_state": true
                     }
                   }
                 ]
               }
             },
             {
-              "dv_sky_nebula": {
+              "dv_bg_section_tab": {
                 "type": "panel",
-                "anchor_from": "top_middle",
-                "anchor_to": "top_middle",
-                "offset": [
-                  0,
-                  15
-                ],
                 "size": [
-                  "33% - 3px",
-                  34
+                  "50% - 3px",
+                  17
                 ],
-                "layer": 3,
-                "controls": [
-                  {
-                    "border": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.65,
-                        0.32,
-                        0.87
-                      ],
-                      "alpha": 0.95,
-                      "layer": 0
-                    }
-                  },
-                  {
-                    "bg": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.18,
-                        0.07,
-                        0.29
-                      ],
-                      "size": [
-                        "100% - 2px",
-                        "100% - 2px"
-                      ],
-                      "layer": 1
-                    }
-                  },
-                  {
-                    "preview": {
-                      "type": "image",
-                      "texture": "textures/ui/dv_sky_nebula",
-                      "size": [
-                        "100% - 2px",
-                        18
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
-                        1
-                      ],
-                      "keep_ratio": false,
-                      "layer": 2
-                    }
-                  },
-                  {
-                    "name": {
-                      "type": "label",
-                      "text": "Галактика",
-                      "localize": false,
-                      "color": [
-                        0.96,
-                        0.91,
-                        1
-                      ],
-                      "font_scale_factor": 0.65,
-                      "text_alignment": "center",
-                      "size": [
-                        "100% - 2px",
-                        14
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
-                        19
-                      ],
-                      "layer": 3
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "dv_sky_aurora": {
-                "type": "panel",
                 "anchor_from": "top_right",
                 "anchor_to": "top_right",
                 "offset": [
-                  -3,
-                  15
+                  -2,
+                  0
                 ],
-                "size": [
-                  "33% - 3px",
-                  34
-                ],
-                "layer": 3,
+                "layer": 5,
                 "controls": [
                   {
-                    "border": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.65,
-                        0.32,
-                        0.87
-                      ],
-                      "alpha": 0.95,
-                      "layer": 0
-                    }
-                  },
-                  {
-                    "bg": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.18,
-                        0.07,
-                        0.29
-                      ],
-                      "size": [
-                        "100% - 2px",
-                        "100% - 2px"
-                      ],
-                      "layer": 1
-                    }
-                  },
-                  {
-                    "preview": {
-                      "type": "image",
-                      "texture": "textures/ui/dv_sky_aurora",
-                      "size": [
-                        "100% - 2px",
-                        18
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
+                    "toggle@common_toggles.dark_text_toggle": {
+                      "$button_text": "Фон",
+                      "$toggle_name": "dv_gallery_tabs",
+                      "$toggle_view_binding_name": "dv_bg_page_selected",
+                      "$toggle_binding_type": "none",
+                      "$default_text_color": [
+                        0.88,
+                        0.77,
                         1
                       ],
-                      "keep_ratio": false,
-                      "layer": 2
-                    }
-                  },
-                  {
-                    "name": {
-                      "type": "label",
-                      "text": "Северное\nсияние",
-                      "localize": false,
-                      "color": [
-                        0.96,
-                        0.91,
-                        1
+                      "$hover_text_color": [
+                        1,
+                        0.59,
+                        0.13
                       ],
-                      "font_scale_factor": 0.65,
-                      "text_alignment": "center",
-                      "size": [
-                        "100% - 2px",
-                        14
+                      "$default_checked_text_color": [
+                        1,
+                        0.59,
+                        0.13
                       ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
-                        19
+                      "$hover_checked_text_color": [
+                        1,
+                        0.59,
+                        0.13
                       ],
-                      "layer": 3
+                      "$radio_toggle_group": true,
+                      "$toggle_group_forced_index": 1,
+                      "$toggle_group_default_selected": 0,
+                      "$toggle_default_state": false
                     }
                   }
                 ]
               }
             },
             {
-              "dv_sky_blood": {
+              "dv_sky_section": {
                 "type": "panel",
+                "size": [
+                  "100%",
+                  "100% - 18px"
+                ],
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [
-                  3,
-                  51
-                ],
-                "size": [
-                  "33% - 3px",
-                  34
-                ],
-                "layer": 3,
-                "controls": [
-                  {
-                    "border": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.65,
-                        0.32,
-                        0.87
-                      ],
-                      "alpha": 0.95,
-                      "layer": 0
-                    }
-                  },
-                  {
-                    "bg": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.18,
-                        0.07,
-                        0.29
-                      ],
-                      "size": [
-                        "100% - 2px",
-                        "100% - 2px"
-                      ],
-                      "layer": 1
-                    }
-                  },
-                  {
-                    "preview": {
-                      "type": "image",
-                      "texture": "textures/ui/dv_sky_blood",
-                      "size": [
-                        "100% - 2px",
-                        18
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
-                        1
-                      ],
-                      "keep_ratio": false,
-                      "layer": 2
-                    }
-                  },
-                  {
-                    "name": {
-                      "type": "label",
-                      "text": "Кровавая\nлуна",
-                      "localize": false,
-                      "color": [
-                        0.96,
-                        0.91,
-                        1
-                      ],
-                      "font_scale_factor": 0.65,
-                      "text_alignment": "center",
-                      "size": [
-                        "100% - 2px",
-                        14
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "offset": [
-                        0,
-                        19
-                      ],
-                      "layer": 3
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "dv_sky_realistic": {
-                "type": "panel",
-                "anchor_from": "top_middle",
-                "anchor_to": "top_middle",
                 "offset": [
                   0,
-                  51
+                  18
                 ],
-                "size": [
-                  "33% - 3px",
-                  34
+                "layer": 4,
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "dv_sky_page_selected",
+                    "source_property_name": "#toggle_state",
+                    "target_property_name": "#visible",
+                    "binding_condition": "always"
+                  }
                 ],
-                "layer": 3,
                 "controls": [
                   {
-                    "border": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.65,
-                        0.32,
-                        0.87
+                    "dv_sky_sunset": {
+                      "type": "panel",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        3,
+                        0
                       ],
-                      "alpha": 0.95,
-                      "layer": 0
+                      "size": [
+                        "33% - 3px",
+                        34
+                      ],
+                      "layer": 3,
+                      "controls": [
+                        {
+                          "border": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.65,
+                              0.32,
+                              0.87
+                            ],
+                            "alpha": 0.95,
+                            "layer": 0
+                          }
+                        },
+                        {
+                          "bg": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.18,
+                              0.07,
+                              0.29
+                            ],
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "preview": {
+                            "type": "image",
+                            "texture": "textures/ui/dv_sky_sunset",
+                            "size": [
+                              "100% - 2px",
+                              18
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              1
+                            ],
+                            "keep_ratio": false,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "name": {
+                            "type": "label",
+                            "text": "Закат",
+                            "localize": false,
+                            "color": [
+                              0.96,
+                              0.91,
+                              1
+                            ],
+                            "font_scale_factor": 0.65,
+                            "text_alignment": "center",
+                            "size": [
+                              "100% - 2px",
+                              14
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              19
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
                     }
                   },
                   {
-                    "bg": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.18,
-                        0.07,
-                        0.29
-                      ],
-                      "size": [
-                        "100% - 2px",
-                        "100% - 2px"
-                      ],
-                      "layer": 1
-                    }
-                  },
-                  {
-                    "preview": {
-                      "type": "image",
-                      "texture": "textures/ui/dv_sky_realistic",
-                      "size": [
-                        "100% - 2px",
-                        18
-                      ],
+                    "dv_sky_nebula": {
+                      "type": "panel",
                       "anchor_from": "top_middle",
                       "anchor_to": "top_middle",
                       "offset": [
                         0,
-                        1
+                        0
                       ],
-                      "keep_ratio": false,
-                      "layer": 2
+                      "size": [
+                        "33% - 3px",
+                        34
+                      ],
+                      "layer": 3,
+                      "controls": [
+                        {
+                          "border": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.65,
+                              0.32,
+                              0.87
+                            ],
+                            "alpha": 0.95,
+                            "layer": 0
+                          }
+                        },
+                        {
+                          "bg": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.18,
+                              0.07,
+                              0.29
+                            ],
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "preview": {
+                            "type": "image",
+                            "texture": "textures/ui/dv_sky_nebula",
+                            "size": [
+                              "100% - 2px",
+                              18
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              1
+                            ],
+                            "keep_ratio": false,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "name": {
+                            "type": "label",
+                            "text": "Галактика",
+                            "localize": false,
+                            "color": [
+                              0.96,
+                              0.91,
+                              1
+                            ],
+                            "font_scale_factor": 0.65,
+                            "text_alignment": "center",
+                            "size": [
+                              "100% - 2px",
+                              14
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              19
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
                     }
                   },
                   {
-                    "name": {
+                    "dv_sky_aurora": {
+                      "type": "panel",
+                      "anchor_from": "top_right",
+                      "anchor_to": "top_right",
+                      "offset": [
+                        -3,
+                        0
+                      ],
+                      "size": [
+                        "33% - 3px",
+                        34
+                      ],
+                      "layer": 3,
+                      "controls": [
+                        {
+                          "border": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.65,
+                              0.32,
+                              0.87
+                            ],
+                            "alpha": 0.95,
+                            "layer": 0
+                          }
+                        },
+                        {
+                          "bg": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.18,
+                              0.07,
+                              0.29
+                            ],
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "preview": {
+                            "type": "image",
+                            "texture": "textures/ui/dv_sky_aurora",
+                            "size": [
+                              "100% - 2px",
+                              18
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              1
+                            ],
+                            "keep_ratio": false,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "name": {
+                            "type": "label",
+                            "text": "Северное\nсияние",
+                            "localize": false,
+                            "color": [
+                              0.96,
+                              0.91,
+                              1
+                            ],
+                            "font_scale_factor": 0.65,
+                            "text_alignment": "center",
+                            "size": [
+                              "100% - 2px",
+                              14
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              19
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_sky_blood": {
+                      "type": "panel",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        3,
+                        36
+                      ],
+                      "size": [
+                        "33% - 3px",
+                        34
+                      ],
+                      "layer": 3,
+                      "controls": [
+                        {
+                          "border": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.65,
+                              0.32,
+                              0.87
+                            ],
+                            "alpha": 0.95,
+                            "layer": 0
+                          }
+                        },
+                        {
+                          "bg": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.18,
+                              0.07,
+                              0.29
+                            ],
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "preview": {
+                            "type": "image",
+                            "texture": "textures/ui/dv_sky_blood",
+                            "size": [
+                              "100% - 2px",
+                              18
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              1
+                            ],
+                            "keep_ratio": false,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "name": {
+                            "type": "label",
+                            "text": "Кровавая\nлуна",
+                            "localize": false,
+                            "color": [
+                              0.96,
+                              0.91,
+                              1
+                            ],
+                            "font_scale_factor": 0.65,
+                            "text_alignment": "center",
+                            "size": [
+                              "100% - 2px",
+                              14
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              19
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_sky_realistic": {
+                      "type": "panel",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        36
+                      ],
+                      "size": [
+                        "33% - 3px",
+                        34
+                      ],
+                      "layer": 3,
+                      "controls": [
+                        {
+                          "border": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.65,
+                              0.32,
+                              0.87
+                            ],
+                            "alpha": 0.95,
+                            "layer": 0
+                          }
+                        },
+                        {
+                          "bg": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.18,
+                              0.07,
+                              0.29
+                            ],
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "preview": {
+                            "type": "image",
+                            "texture": "textures/ui/dv_sky_realistic",
+                            "size": [
+                              "100% - 2px",
+                              18
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              1
+                            ],
+                            "keep_ratio": false,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "name": {
+                            "type": "label",
+                            "text": "Реалистичное",
+                            "localize": false,
+                            "color": [
+                              0.96,
+                              0.91,
+                              1
+                            ],
+                            "font_scale_factor": 0.65,
+                            "text_alignment": "center",
+                            "size": [
+                              "100% - 2px",
+                              14
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              19
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_sky_anime": {
+                      "type": "panel",
+                      "anchor_from": "top_right",
+                      "anchor_to": "top_right",
+                      "offset": [
+                        -3,
+                        36
+                      ],
+                      "size": [
+                        "33% - 3px",
+                        34
+                      ],
+                      "layer": 3,
+                      "controls": [
+                        {
+                          "border": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.65,
+                              0.32,
+                              0.87
+                            ],
+                            "alpha": 0.95,
+                            "layer": 0
+                          }
+                        },
+                        {
+                          "bg": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.18,
+                              0.07,
+                              0.29
+                            ],
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "preview": {
+                            "type": "image",
+                            "texture": "textures/ui/dv_sky_anime",
+                            "size": [
+                              "100% - 2px",
+                              18
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              1
+                            ],
+                            "keep_ratio": false,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "name": {
+                            "type": "label",
+                            "text": "Аниме",
+                            "localize": false,
+                            "color": [
+                              0.96,
+                              0.91,
+                              1
+                            ],
+                            "font_scale_factor": 0.65,
+                            "text_alignment": "center",
+                            "size": [
+                              "100% - 2px",
+                              14
+                            ],
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              19
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_sky_default": {
                       "type": "label",
-                      "text": "Реалистичное",
+                      "text": "Стандартное небо — тоже доступно",
                       "localize": false,
                       "color": [
-                        0.96,
-                        0.91,
-                        1
+                        0.86,
+                        0.76,
+                        0.97
                       ],
-                      "font_scale_factor": 0.65,
-                      "text_alignment": "center",
+                      "font_scale_factor": 0.7,
                       "size": [
-                        "100% - 2px",
-                        14
+                        "100% - 6px",
+                        12
                       ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
                       "offset": [
-                        0,
-                        19
+                        4,
+                        73
+                      ],
+                      "layer": 3
+                    }
+                  },
+                  {
+                    "dv_sky_hint": {
+                      "type": "label",
+                      "text": "Смена неба: настройки пака",
+                      "localize": false,
+                      "color": [
+                        0.82,
+                        0.7,
+                        0.94
+                      ],
+                      "font_scale_factor": 0.7,
+                      "size": [
+                        "100% - 6px",
+                        12
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        4,
+                        84
                       ],
                       "layer": 3
                     }
@@ -889,141 +1130,2067 @@
               }
             },
             {
-              "dv_sky_anime": {
+              "dv_bg_section": {
                 "type": "panel",
-                "anchor_from": "top_right",
-                "anchor_to": "top_right",
-                "offset": [
-                  -3,
-                  51
-                ],
                 "size": [
-                  "33% - 3px",
-                  34
+                  "100%",
+                  "100% - 18px"
                 ],
-                "layer": 3,
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  0,
+                  18
+                ],
+                "layer": 4,
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "source_control_name": "dv_bg_page_selected",
+                    "source_property_name": "#toggle_state",
+                    "target_property_name": "#visible",
+                    "binding_condition": "always"
+                  }
+                ],
                 "controls": [
                   {
-                    "border": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.65,
-                        0.32,
-                        0.87
+                    "dv_bg_page_buttons": {
+                      "type": "stack_panel",
+                      "orientation": "horizontal",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        3,
+                        0
                       ],
-                      "alpha": 0.95,
-                      "layer": 0
+                      "size": [
+                        "100% - 6px",
+                        15
+                      ],
+                      "layer": 5,
+                      "controls": [
+                        {
+                          "page_0": {
+                            "type": "panel",
+                            "size": [
+                              "25%",
+                              15
+                            ],
+                            "layer": 5,
+                            "controls": [
+                              {
+                                "toggle@common_toggles.dark_text_toggle": {
+                                  "$button_text": "Неон",
+                                  "$toggle_name": "dv_bg_pages",
+                                  "$toggle_view_binding_name": "dv_bg_page_0",
+                                  "$toggle_binding_type": "none",
+                                  "$default_text_color": [
+                                    0.88,
+                                    0.77,
+                                    1
+                                  ],
+                                  "$hover_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$default_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$hover_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$radio_toggle_group": true,
+                                  "$toggle_group_forced_index": 0,
+                                  "$toggle_group_default_selected": 0,
+                                  "$toggle_default_state": true
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_1": {
+                            "type": "panel",
+                            "size": [
+                              "25%",
+                              15
+                            ],
+                            "layer": 5,
+                            "controls": [
+                              {
+                                "toggle@common_toggles.dark_text_toggle": {
+                                  "$button_text": "Арт",
+                                  "$toggle_name": "dv_bg_pages",
+                                  "$toggle_view_binding_name": "dv_bg_page_1",
+                                  "$toggle_binding_type": "none",
+                                  "$default_text_color": [
+                                    0.88,
+                                    0.77,
+                                    1
+                                  ],
+                                  "$hover_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$default_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$hover_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$radio_toggle_group": true,
+                                  "$toggle_group_forced_index": 1,
+                                  "$toggle_group_default_selected": 0,
+                                  "$toggle_default_state": false
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_2": {
+                            "type": "panel",
+                            "size": [
+                              "25%",
+                              15
+                            ],
+                            "layer": 5,
+                            "controls": [
+                              {
+                                "toggle@common_toggles.dark_text_toggle": {
+                                  "$button_text": "Аля",
+                                  "$toggle_name": "dv_bg_pages",
+                                  "$toggle_view_binding_name": "dv_bg_page_2",
+                                  "$toggle_binding_type": "none",
+                                  "$default_text_color": [
+                                    0.88,
+                                    0.77,
+                                    1
+                                  ],
+                                  "$hover_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$default_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$hover_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$radio_toggle_group": true,
+                                  "$toggle_group_forced_index": 2,
+                                  "$toggle_group_default_selected": 0,
+                                  "$toggle_default_state": false
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_3": {
+                            "type": "panel",
+                            "size": [
+                              "25%",
+                              15
+                            ],
+                            "layer": 5,
+                            "controls": [
+                              {
+                                "toggle@common_toggles.dark_text_toggle": {
+                                  "$button_text": "Герои",
+                                  "$toggle_name": "dv_bg_pages",
+                                  "$toggle_view_binding_name": "dv_bg_page_3",
+                                  "$toggle_binding_type": "none",
+                                  "$default_text_color": [
+                                    0.88,
+                                    0.77,
+                                    1
+                                  ],
+                                  "$hover_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$default_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$hover_checked_text_color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "$radio_toggle_group": true,
+                                  "$toggle_group_forced_index": 3,
+                                  "$toggle_group_default_selected": 0,
+                                  "$toggle_default_state": false
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
                     }
                   },
                   {
-                    "bg": {
-                      "type": "image",
-                      "texture": "textures/ui/White",
-                      "color": [
-                        0.18,
-                        0.07,
-                        0.29
-                      ],
-                      "size": [
-                        "100% - 2px",
-                        "100% - 2px"
-                      ],
-                      "layer": 1
-                    }
-                  },
-                  {
-                    "preview": {
-                      "type": "image",
-                      "texture": "textures/ui/dv_sky_anime",
-                      "size": [
-                        "100% - 2px",
-                        18
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
+                    "dv_bg_gallery_0": {
+                      "type": "panel",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
                       "offset": [
                         0,
-                        1
+                        16
                       ],
-                      "keep_ratio": false,
-                      "layer": 2
+                      "size": [
+                        "100%",
+                        "100% - 16px"
+                      ],
+                      "layer": 4,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "dv_bg_page_0",
+                          "source_property_name": "#toggle_state",
+                          "target_property_name": "#visible",
+                          "binding_condition": "always"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "dv_card_transparent": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_transparent",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Прозрачный",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_glass": {
+                            "type": "panel",
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_glass",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Фиолетовое\nстекло",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_red": {
+                            "type": "panel",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            "offset": [
+                              -3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_red",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Красный\nнеон",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_galaxy": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_galaxy",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Галактика",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_gold": {
+                            "type": "panel",
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_gold",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Золотой",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_black": {
+                            "type": "panel",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            "offset": [
+                              -3,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_black",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Чёрный",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
                     }
                   },
                   {
-                    "name": {
+                    "dv_bg_gallery_1": {
+                      "type": "panel",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        0,
+                        16
+                      ],
+                      "size": [
+                        "100%",
+                        "100% - 16px"
+                      ],
+                      "layer": 4,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "dv_bg_page_1",
+                          "source_property_name": "#toggle_state",
+                          "target_property_name": "#visible",
+                          "binding_condition": "always"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "dv_card_sakura": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_sakura",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Сакура",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_ice": {
+                            "type": "panel",
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_ice",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Ледяной",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_anime_scene": {
+                            "type": "panel",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            "offset": [
+                              -3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_anime_scene",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Аниме-\nпейзаж",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_valley": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_valley",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Неоновая\nдолина",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_cats": {
+                            "type": "panel",
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_cats",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Кошки",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_catgirl": {
+                            "type": "panel",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            "offset": [
+                              -3,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_catgirl",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Кошкодевочка",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_bg_gallery_2": {
+                      "type": "panel",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        0,
+                        16
+                      ],
+                      "size": [
+                        "100%",
+                        "100% - 16px"
+                      ],
+                      "layer": 4,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "dv_bg_page_2",
+                          "source_property_name": "#toggle_state",
+                          "target_property_name": "#visible",
+                          "binding_condition": "always"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "dv_card_alya": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_alya",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Аля: закат",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_alya_winter": {
+                            "type": "panel",
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_alya_winter",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Аля: зима",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_alya_library": {
+                            "type": "panel",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            "offset": [
+                              -3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_alya_library",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Аля:\nбиблиотека",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_alya_city": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              30
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_alya_city",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Аля:\nночной город",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_bg_gallery_3": {
+                      "type": "panel",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        0,
+                        16
+                      ],
+                      "size": [
+                        "100%",
+                        "100% - 16px"
+                      ],
+                      "layer": 4,
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "dv_bg_page_3",
+                          "source_property_name": "#toggle_state",
+                          "target_property_name": "#visible",
+                          "binding_condition": "always"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "dv_card_yuki": {
+                            "type": "panel",
+                            "anchor_from": "top_left",
+                            "anchor_to": "top_left",
+                            "offset": [
+                              3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_yuki",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Юки",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_masha": {
+                            "type": "panel",
+                            "anchor_from": "top_middle",
+                            "anchor_to": "top_middle",
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_masha",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Маша",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_card_ayano": {
+                            "type": "panel",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            "offset": [
+                              -3,
+                              0
+                            ],
+                            "size": [
+                              "33% - 3px",
+                              28
+                            ],
+                            "layer": 3,
+                            "controls": [
+                              {
+                                "border": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.65,
+                                    0.32,
+                                    0.87
+                                  ],
+                                  "alpha": 0.95,
+                                  "layer": 0
+                                }
+                              },
+                              {
+                                "bg": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.18,
+                                    0.07,
+                                    0.29
+                                  ],
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "preview": {
+                                  "type": "image",
+                                  "texture": "textures/ui/dv_bg_ayano",
+                                  "size": [
+                                    "100% - 2px",
+                                    14
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    1
+                                  ],
+                                  "keep_ratio": false,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "name": {
+                                  "type": "label",
+                                  "text": "Аяно",
+                                  "localize": false,
+                                  "color": [
+                                    0.96,
+                                    0.91,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.59,
+                                  "text_alignment": "center",
+                                  "size": [
+                                    "100% - 2px",
+                                    13
+                                  ],
+                                  "anchor_from": "top_middle",
+                                  "anchor_to": "top_middle",
+                                  "offset": [
+                                    0,
+                                    15
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_bg_hint": {
                       "type": "label",
-                      "text": "Аниме",
+                      "text": "Смена: настройки пака фонов",
                       "localize": false,
                       "color": [
-                        0.96,
-                        0.91,
-                        1
+                        0.86,
+                        0.75,
+                        0.97
                       ],
-                      "font_scale_factor": 0.65,
-                      "text_alignment": "center",
+                      "font_scale_factor": 0.68,
                       "size": [
-                        "100% - 2px",
-                        14
+                        "100% - 6px",
+                        12
                       ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
                       "offset": [
-                        0,
-                        19
+                        3,
+                        77
                       ],
                       "layer": 3
                     }
                   }
                 ]
-              }
-            },
-            {
-              "dv_sky_default": {
-                "type": "label",
-                "text": "Стандартное небо — тоже доступно",
-                "localize": false,
-                "color": [
-                  0.86,
-                  0.76,
-                  0.97
-                ],
-                "font_scale_factor": 0.7,
-                "size": [
-                  "100% - 6px",
-                  12
-                ],
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  4,
-                  88
-                ],
-                "layer": 3
-              }
-            },
-            {
-              "dv_sky_hint": {
-                "type": "label",
-                "text": "Смена неба: настройки пака",
-                "localize": false,
-                "color": [
-                  0.82,
-                  0.7,
-                  0.94
-                ],
-                "font_scale_factor": 0.7,
-                "size": [
-                  "100% - 6px",
-                  12
-                ],
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  4,
-                  99
-                ],
-                "layer": 3
               }
             }
           ]

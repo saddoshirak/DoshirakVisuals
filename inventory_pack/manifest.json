@@ -1,0 +1,126 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "DoshirakVisuals — Inventory Backgrounds v1.0.11",
+    "description": "19 independent inventory background presets; enable above DoshirakVisuals",
+    "uuid": "a5e94d21-7fc2-4cca-9fc5-bda00c61472f",
+    "version": [
+      1,
+      0,
+      11
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3c10dfe8-4a77-4413-b47e-7d210e45f17b",
+      "version": [
+        1,
+        0,
+        11
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "transparent",
+      "name": "Прозрачный",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "glass",
+      "name": "Фиолетовое стекло",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "red",
+      "name": "Красный неон",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "galaxy",
+      "name": "Галактика",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "gold",
+      "name": "Золотой",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "black",
+      "name": "Чёрный",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "sakura",
+      "name": "Сакура",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "ice",
+      "name": "Ледяной",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "anime_scene",
+      "name": "Аниме-пейзаж",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "valley",
+      "name": "Неоновая долина",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "cats",
+      "name": "Кошки",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "catgirl",
+      "name": "Кошкодевочка",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "alya",
+      "name": "Аля — закат",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "alya_winter",
+      "name": "Аля — зима",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "alya_library",
+      "name": "Аля — библиотека",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "alya_city",
+      "name": "Аля — ночной город",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "yuki",
+      "name": "Юки",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "masha",
+      "name": "Маша",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "ayano",
+      "name": "Аяно",
+      "memory_tier": 1
+    }
+  ]
+}
