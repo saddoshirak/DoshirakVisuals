@@ -433,37 +433,143 @@
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  3
+                  2
                 ],
                 "layer": 3
               }
             },
             {
-              "dv_sky_nebula": {
+              "dv_sky_sunset": {
                 "type": "panel",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
-                  4,
-                  17
+                  3,
+                  15
                 ],
                 "size": [
-                  "100% - 8px",
-                  22
+                  "33% - 3px",
+                  34
                 ],
                 "layer": 3,
                 "controls": [
+                  {
+                    "border": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.65,
+                        0.32,
+                        0.87
+                      ],
+                      "alpha": 0.95,
+                      "layer": 0
+                    }
+                  },
                   {
                     "bg": {
                       "type": "image",
                       "texture": "textures/ui/White",
                       "color": [
-                        0.24,
-                        0.12,
-                        0.37
+                        0.18,
+                        0.07,
+                        0.29
                       ],
-                      "alpha": 0.87,
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "preview": {
+                      "type": "image",
+                      "texture": "textures/ui/dv_sky_sunset",
+                      "size": [
+                        "100% - 2px",
+                        18
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        1
+                      ],
+                      "keep_ratio": false,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "name": {
+                      "type": "label",
+                      "text": "Закат",
+                      "localize": false,
+                      "color": [
+                        0.96,
+                        0.91,
+                        1
+                      ],
+                      "font_scale_factor": 0.65,
+                      "text_alignment": "center",
+                      "size": [
+                        "100% - 2px",
+                        14
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        19
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "dv_sky_nebula": {
+                "type": "panel",
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "offset": [
+                  0,
+                  15
+                ],
+                "size": [
+                  "33% - 3px",
+                  34
+                ],
+                "layer": 3,
+                "controls": [
+                  {
+                    "border": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.65,
+                        0.32,
+                        0.87
+                      ],
+                      "alpha": 0.95,
                       "layer": 0
+                    }
+                  },
+                  {
+                    "bg": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.18,
+                        0.07,
+                        0.29
+                      ],
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "layer": 1
                     }
                   },
                   {
@@ -471,39 +577,40 @@
                       "type": "image",
                       "texture": "textures/ui/dv_sky_nebula",
                       "size": [
-                        43,
-                        20
+                        "100% - 2px",
+                        18
                       ],
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
                       "offset": [
-                        1,
+                        0,
                         1
                       ],
                       "keep_ratio": false,
-                      "layer": 1
+                      "layer": 2
                     }
                   },
                   {
                     "name": {
                       "type": "label",
-                      "text": "Фиолетовая туманность",
+                      "text": "Галактика",
                       "localize": false,
                       "color": [
-                        0.94,
-                        0.89,
+                        0.96,
+                        0.91,
                         1
                       ],
-                      "font_scale_factor": 0.78,
+                      "font_scale_factor": 0.65,
+                      "text_alignment": "center",
                       "size": [
-                        "100% - 50px",
-                        12
+                        "100% - 2px",
+                        14
                       ],
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
                       "offset": [
-                        48,
-                        5
+                        0,
+                        19
                       ],
                       "layer": 3
                     }
@@ -514,29 +621,45 @@
             {
               "dv_sky_aurora": {
                 "type": "panel",
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
                 "offset": [
-                  4,
-                  41
+                  -3,
+                  15
                 ],
                 "size": [
-                  "100% - 8px",
-                  22
+                  "33% - 3px",
+                  34
                 ],
                 "layer": 3,
                 "controls": [
+                  {
+                    "border": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.65,
+                        0.32,
+                        0.87
+                      ],
+                      "alpha": 0.95,
+                      "layer": 0
+                    }
+                  },
                   {
                     "bg": {
                       "type": "image",
                       "texture": "textures/ui/White",
                       "color": [
-                        0.24,
-                        0.12,
-                        0.37
+                        0.18,
+                        0.07,
+                        0.29
                       ],
-                      "alpha": 0.87,
-                      "layer": 0
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "layer": 1
                     }
                   },
                   {
@@ -544,39 +667,40 @@
                       "type": "image",
                       "texture": "textures/ui/dv_sky_aurora",
                       "size": [
-                        43,
-                        20
+                        "100% - 2px",
+                        18
                       ],
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
                       "offset": [
-                        1,
+                        0,
                         1
                       ],
                       "keep_ratio": false,
-                      "layer": 1
+                      "layer": 2
                     }
                   },
                   {
                     "name": {
                       "type": "label",
-                      "text": "Северное сияние",
+                      "text": "Северное\nсияние",
                       "localize": false,
                       "color": [
-                        0.94,
-                        0.89,
+                        0.96,
+                        0.91,
                         1
                       ],
-                      "font_scale_factor": 0.78,
+                      "font_scale_factor": 0.65,
+                      "text_alignment": "center",
                       "size": [
-                        "100% - 50px",
-                        12
+                        "100% - 2px",
+                        14
                       ],
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
                       "offset": [
-                        48,
-                        5
+                        0,
+                        19
                       ],
                       "layer": 3
                     }
@@ -585,71 +709,88 @@
               }
             },
             {
-              "dv_sky_sunset": {
+              "dv_sky_blood": {
                 "type": "panel",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [
-                  4,
-                  65
+                  3,
+                  51
                 ],
                 "size": [
-                  "100% - 8px",
-                  22
+                  "33% - 3px",
+                  34
                 ],
                 "layer": 3,
                 "controls": [
+                  {
+                    "border": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.65,
+                        0.32,
+                        0.87
+                      ],
+                      "alpha": 0.95,
+                      "layer": 0
+                    }
+                  },
                   {
                     "bg": {
                       "type": "image",
                       "texture": "textures/ui/White",
                       "color": [
-                        0.24,
-                        0.12,
-                        0.37
+                        0.18,
+                        0.07,
+                        0.29
                       ],
-                      "alpha": 0.87,
-                      "layer": 0
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "layer": 1
                     }
                   },
                   {
                     "preview": {
                       "type": "image",
-                      "texture": "textures/ui/dv_sky_sunset",
+                      "texture": "textures/ui/dv_sky_blood",
                       "size": [
-                        43,
-                        20
+                        "100% - 2px",
+                        18
                       ],
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
                       "offset": [
-                        1,
+                        0,
                         1
                       ],
                       "keep_ratio": false,
-                      "layer": 1
+                      "layer": 2
                     }
                   },
                   {
                     "name": {
                       "type": "label",
-                      "text": "Розовый закат",
+                      "text": "Кровавая\nлуна",
                       "localize": false,
                       "color": [
-                        0.94,
-                        0.89,
+                        0.96,
+                        0.91,
                         1
                       ],
-                      "font_scale_factor": 0.78,
+                      "font_scale_factor": 0.65,
+                      "text_alignment": "center",
                       "size": [
-                        "100% - 50px",
-                        12
+                        "100% - 2px",
+                        14
                       ],
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
                       "offset": [
-                        48,
-                        5
+                        0,
+                        19
                       ],
                       "layer": 3
                     }
@@ -658,16 +799,196 @@
               }
             },
             {
-              "dv_sky_hint": {
+              "dv_sky_realistic": {
+                "type": "panel",
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "offset": [
+                  0,
+                  51
+                ],
+                "size": [
+                  "33% - 3px",
+                  34
+                ],
+                "layer": 3,
+                "controls": [
+                  {
+                    "border": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.65,
+                        0.32,
+                        0.87
+                      ],
+                      "alpha": 0.95,
+                      "layer": 0
+                    }
+                  },
+                  {
+                    "bg": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.18,
+                        0.07,
+                        0.29
+                      ],
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "preview": {
+                      "type": "image",
+                      "texture": "textures/ui/dv_sky_realistic",
+                      "size": [
+                        "100% - 2px",
+                        18
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        1
+                      ],
+                      "keep_ratio": false,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "name": {
+                      "type": "label",
+                      "text": "Реалистичное",
+                      "localize": false,
+                      "color": [
+                        0.96,
+                        0.91,
+                        1
+                      ],
+                      "font_scale_factor": 0.65,
+                      "text_alignment": "center",
+                      "size": [
+                        "100% - 2px",
+                        14
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        19
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "dv_sky_anime": {
+                "type": "panel",
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
+                "offset": [
+                  -3,
+                  51
+                ],
+                "size": [
+                  "33% - 3px",
+                  34
+                ],
+                "layer": 3,
+                "controls": [
+                  {
+                    "border": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.65,
+                        0.32,
+                        0.87
+                      ],
+                      "alpha": 0.95,
+                      "layer": 0
+                    }
+                  },
+                  {
+                    "bg": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.18,
+                        0.07,
+                        0.29
+                      ],
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "preview": {
+                      "type": "image",
+                      "texture": "textures/ui/dv_sky_anime",
+                      "size": [
+                        "100% - 2px",
+                        18
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        1
+                      ],
+                      "keep_ratio": false,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "name": {
+                      "type": "label",
+                      "text": "Аниме",
+                      "localize": false,
+                      "color": [
+                        0.96,
+                        0.91,
+                        1
+                      ],
+                      "font_scale_factor": 0.65,
+                      "text_alignment": "center",
+                      "size": [
+                        "100% - 2px",
+                        14
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [
+                        0,
+                        19
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "dv_sky_default": {
                 "type": "label",
-                "text": "Выбор неба: настройки пака",
+                "text": "Стандартное небо — тоже доступно",
                 "localize": false,
                 "color": [
-                  0.82,
-                  0.7,
-                  0.94
+                  0.86,
+                  0.76,
+                  0.97
                 ],
-                "font_scale_factor": 0.72,
+                "font_scale_factor": 0.7,
                 "size": [
                   "100% - 6px",
                   12
@@ -676,22 +997,22 @@
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  91
+                  88
                 ],
                 "layer": 3
               }
             },
             {
-              "dv_inventory_status": {
+              "dv_sky_hint": {
                 "type": "label",
-                "text": "Фон: прозрачное стекло",
+                "text": "Смена неба: настройки пака",
                 "localize": false,
                 "color": [
                   0.82,
                   0.7,
                   0.94
                 ],
-                "font_scale_factor": 0.72,
+                "font_scale_factor": 0.7,
                 "size": [
                   "100% - 6px",
                   12
@@ -700,7 +1021,7 @@
                 "anchor_to": "top_left",
                 "offset": [
                   4,
-                  103
+                  99
                 ],
                 "layer": 3
               }
