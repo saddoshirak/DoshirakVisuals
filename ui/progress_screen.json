@@ -2,7 +2,7 @@
   "namespace": "progress",
   "fancy_progress_loading_bars": {
     "size": [
-      "90%",
+      "60%",
       "16%x"
     ],
     "controls": [

@@ -21,3 +21,7 @@ Removed the custom interactive HUD entirely to prevent hotbar selection from ope
 
 ## v1.0.15 — HUD only
 Removed the DV pause-screen override entirely at the user's request. DV again lives only in the world HUD and follows native HUD visibility. All 11 switches are pointer-local, with view-scoped pressed mappings and no global input listening, input-scope bypass, or full-screen input panel. The DV opener is a direct sibling of the bound overlay. This is a new experimental touch-input attempt; game runtime testing on the user's Bedrock version is necessary.
+
+
+## v1.0.16 — Experimental live settings overlay
+Removed DV from HUD input. Enter a world and open normal Settings once to try the non-modal DV overlay. DV opens the gallery; MC returns to the native settings content. The world brightness control uses the native gamma option; inventory display and sky/gallery presets still require their pack settings. The overlay is intended to be hidden when covered by other screens. The world loading bar is reduced from 90% to 60% width. Device testing is required; if the overlay does not behave correctly, disable this version. No automatic build is triggered.
