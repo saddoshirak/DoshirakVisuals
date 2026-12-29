@@ -15,3 +15,6 @@ Optional DoshirakDisplay.mcpack is built with the other two packs. Enable it ABO
 
 ## v1.0.13 — Touch menu fix
 Replaced the DV HUD opener and all menu tab switches with explicit local native toggles, touch-first button mappings and direct view-state bindings. The open button is a sibling of the panel; hidden menu does not consume the game screen. Added a DV fallback in the in-world pause screen (not the title screen). Test HUD tap, tab selection, closing, normal movement, and pause fallback on Android. No game runtime test has been performed here.
+
+## v1.0.14 — Isolate DV from gameplay input
+Removed the custom interactive HUD entirely to prevent hotbar selection from opening the menu. All DV content is now hosted in the in-world pause screen, accessed through the orange DV button at its top left. Menu tabs use standard menu toggle controls, without global input interception or always-listening flags. The main menu is unchanged. This revision needs Android runtime verification; direct HUD access is temporarily disabled pending a reliable touch-specific solution.
