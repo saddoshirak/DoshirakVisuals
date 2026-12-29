@@ -18,3 +18,6 @@ Replaced the DV HUD opener and all menu tab switches with explicit local native 
 
 ## v1.0.14 — Isolate DV from gameplay input
 Removed the custom interactive HUD entirely to prevent hotbar selection from opening the menu. All DV content is now hosted in the in-world pause screen, accessed through the orange DV button at its top left. Menu tabs use standard menu toggle controls, without global input interception or always-listening flags. The main menu is unchanged. This revision needs Android runtime verification; direct HUD access is temporarily disabled pending a reliable touch-specific solution.
+
+## v1.0.15 — HUD only
+Removed the DV pause-screen override entirely at the user's request. DV again lives only in the world HUD and follows native HUD visibility. All 11 switches are pointer-local, with view-scoped pressed mappings and no global input listening, input-scope bypass, or full-screen input panel. The DV opener is a direct sibling of the bound overlay. This is a new experimental touch-input attempt; game runtime testing on the user's Bedrock version is necessary.
