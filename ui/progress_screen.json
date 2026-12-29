@@ -57,5 +57,35 @@
       1,
       1
     ]
+  },
+  "dv_world_loading_background": {
+    "type": "image",
+    "texture": "textures/ui/dv_background",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "fill": true,
+    "keep_ratio": false
+  },
+  "world_loading_progress_screen": {
+    "$screen_bg_content": "progress.dv_world_loading_background"
+  },
+  "experience_world_loading_progress_screen": {
+    "$screen_bg_content": "progress.dv_world_loading_background"
+  },
+  "overworld_loading_progress_screen": {
+    "$screen_bg_content": "progress.dv_world_loading_background"
+  },
+  "nether_loading_progress_screen": {
+    "$screen_bg_content": "progress.dv_world_loading_background"
+  },
+  "theend_loading_progress_screen": {
+    "$screen_bg_content": "progress.dv_world_loading_background"
+  },
+  "world_convert_modal_progress_screen": {
+    "$screen_bg_content": "progress.dv_world_loading_background"
   }
 }

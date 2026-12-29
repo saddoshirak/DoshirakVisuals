@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals — Display Settings v1.0.16",
+    "name": "DoshirakVisuals — Display Settings v1.0.17",
     "description": "Independent inventory background transparency and brightness; enable above DV packs",
     "uuid": "b34a90de-d53c-4c9e-973e-8afe4ec7c548",
     "version": [
       1,
       0,
-      16
+      17
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        16
+        17
       ]
     }
   ],

@@ -25,3 +25,7 @@ Removed the DV pause-screen override entirely at the user's request. DV again li
 
 ## v1.0.16 — Experimental live settings overlay
 Removed DV from HUD input. Enter a world and open normal Settings once to try the non-modal DV overlay. DV opens the gallery; MC returns to the native settings content. The world brightness control uses the native gamma option; inventory display and sky/gallery presets still require their pack settings. The overlay is intended to be hidden when covered by other screens. The world loading bar is reduced from 90% to 60% width. Device testing is required; if the overlay does not behave correctly, disable this version. No automatic build is triggered.
+
+
+## v1.0.17 — Matching world loading background
+World-loading and conversion screen variants reuse the main-menu DV background through the native screen background slot. The centered logo, modal and smaller progress bar remain unchanged. Device rendering still needs verification.
