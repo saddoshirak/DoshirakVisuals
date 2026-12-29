@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals v1.0.12 — BETA",
-    "description": "v1.0.12 | Display settings panel, independent inventory opacity and brightness profiles",
+    "name": "DoshirakVisuals v1.0.13 — BETA",
+    "description": "v1.0.13 | Touch input fix for DV menu; in-world pause fallback",
     "uuid": "8b7a21f4-6d93-4c82-a175-92e8b3d640fc",
     "version": [
       1,
       0,
-      12
+      13
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        12
+        13
       ]
     }
   ],

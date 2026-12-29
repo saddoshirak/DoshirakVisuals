@@ -52,63 +52,320 @@
     "layer": 100,
     "controls": [
       {
-        "dv_open": {
-          "type": "panel",
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            6,
-            36
-          ],
-          "size": [
-            30,
-            21
-          ],
-          "controls": [
-            {
-              "toggle@common_toggles.dark_text_toggle": {
-                "$button_text": "DV",
-                "$toggle_name": "dv_open_menu",
-                "$toggle_view_binding_name": "dv_open_state",
-                "$toggle_binding_type": "none",
-                "$default_text_color": [
-                  1,
-                  0.59,
-                  0.13
-                ],
-                "$hover_text_color": [
-                  1,
-                  0.59,
-                  0.13
-                ],
-                "$default_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$hover_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ]
-              }
-            }
-          ],
-          "layer": 110
-        }
-      },
-      {
-        "dv_panel@hud.dv_panel": {
+        "dv_menu@hud.dv_panel": {
+          "visible": false,
           "bindings": [
             {
               "binding_type": "view",
               "source_control_name": "dv_open_state",
               "source_property_name": "#toggle_state",
               "target_property_name": "#visible",
+              "resolve_sibling_scope": true,
               "binding_condition": "always"
             }
           ],
           "layer": 100
+        }
+      },
+      {
+        "dv_open_state": {
+          "type": "toggle",
+          "size": [
+            35,
+            24
+          ],
+          "toggle_name": "dv_open_menu",
+          "toggle_default_state": false,
+          "radio_toggle_group": false,
+          "reset_on_focus_lost": false,
+          "focus_enabled": true,
+          "always_handle_pointer": true,
+          "always_listen_to_input": true,
+          "prevent_touch_input": false,
+          "consume_hover_events": true,
+          "button_mappings": [
+            {
+              "from_button_id": "button.menu_select",
+              "to_button_id": "button.menu_select",
+              "mapping_type": "pressed",
+              "button_up_right_of_first_refusal": true,
+              "ignore_input_scope": true,
+              "consume_event": true
+            },
+            {
+              "from_button_id": "button.menu_ok",
+              "to_button_id": "button.menu_ok",
+              "mapping_type": "focused",
+              "consume_event": true
+            }
+          ],
+          "property_bag": {
+            "#toggle_state": false
+          },
+          "checked_control": "dv_checked",
+          "unchecked_control": "dv_unchecked",
+          "checked_hover_control": "dv_checked_hover",
+          "unchecked_hover_control": "dv_unchecked_hover",
+          "checked_locked_control": "dv_checked",
+          "unchecked_locked_control": "dv_unchecked",
+          "checked_locked_hover_control": "dv_checked",
+          "unchecked_locked_hover_control": "dv_unchecked",
+          "sound_name": "random.click",
+          "sound_volume": 1,
+          "sound_pitch": 1,
+          "controls": [
+            {
+              "dv_unchecked": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "outline": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.54,
+                        0.24,
+                        0.8
+                      ],
+                      "alpha": 1,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "fill": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "color": [
+                        0.13,
+                        0.045,
+                        0.23
+                      ],
+                      "alpha": 0.97,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "caption": {
+                      "type": "label",
+                      "text": "DV",
+                      "localize": false,
+                      "text_alignment": "center",
+                      "color": [
+                        1,
+                        0.59,
+                        0.13
+                      ],
+                      "font_scale_factor": 1.1,
+                      "shadow": true,
+                      "size": [
+                        "100% - 2px",
+                        "100%"
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "dv_checked": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "outline": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.9,
+                        0.43,
+                        0.22
+                      ],
+                      "alpha": 1,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "fill": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "color": [
+                        0.31,
+                        0.12,
+                        0.36
+                      ],
+                      "alpha": 0.97,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "caption": {
+                      "type": "label",
+                      "text": "DV",
+                      "localize": false,
+                      "text_alignment": "center",
+                      "color": [
+                        1,
+                        0.59,
+                        0.13
+                      ],
+                      "font_scale_factor": 1.1,
+                      "shadow": true,
+                      "size": [
+                        "100% - 2px",
+                        "100%"
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "dv_unchecked_hover": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "outline": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.54,
+                        0.24,
+                        0.8
+                      ],
+                      "alpha": 1,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "fill": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "color": [
+                        0.26,
+                        0.12,
+                        0.42
+                      ],
+                      "alpha": 0.97,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "caption": {
+                      "type": "label",
+                      "text": "DV",
+                      "localize": false,
+                      "text_alignment": "center",
+                      "color": [
+                        1,
+                        0.83,
+                        0.5
+                      ],
+                      "font_scale_factor": 1.1,
+                      "shadow": true,
+                      "size": [
+                        "100% - 2px",
+                        "100%"
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "dv_checked_hover": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "controls": [
+                  {
+                    "outline": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "color": [
+                        0.9,
+                        0.43,
+                        0.22
+                      ],
+                      "alpha": 1,
+                      "layer": 1
+                    }
+                  },
+                  {
+                    "fill": {
+                      "type": "image",
+                      "texture": "textures/ui/White",
+                      "size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "color": [
+                        0.31,
+                        0.12,
+                        0.36
+                      ],
+                      "alpha": 0.97,
+                      "layer": 2
+                    }
+                  },
+                  {
+                    "caption": {
+                      "type": "label",
+                      "text": "DV",
+                      "localize": false,
+                      "text_alignment": "center",
+                      "color": [
+                        1,
+                        0.59,
+                        0.13
+                      ],
+                      "font_scale_factor": 1.1,
+                      "shadow": true,
+                      "size": [
+                        "100% - 2px",
+                        "100%"
+                      ],
+                      "layer": 3
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            6,
+            36
+          ],
+          "layer": 120
         }
       }
     ]
@@ -186,7 +443,7 @@
       {
         "dv_subtitle": {
           "type": "label",
-          "text": "DV • нажми DV для закрытия",
+          "text": "DV • повторное нажатие закрывает",
           "localize": false,
           "color": [
             0.81,
@@ -246,35 +503,299 @@
           ],
           "controls": [
             {
-              "toggle@common_toggles.dark_text_toggle": {
-                "$button_text": "Визуалы",
-                "$toggle_name": "dv_tabs",
-                "$toggle_view_binding_name": "dv_visual_state",
-                "$toggle_binding_type": "none",
-                "$default_text_color": [
-                  1,
-                  0.59,
-                  0.13
+              "dv_visual_state": {
+                "type": "toggle",
+                "size": [
+                  "100%",
+                  "100%"
                 ],
-                "$hover_text_color": [
-                  1,
-                  0.59,
-                  0.13
+                "toggle_name": "dv_tabs",
+                "toggle_default_state": true,
+                "radio_toggle_group": true,
+                "toggle_group_forced_index": 0,
+                "toggle_group_default_selected": 0,
+                "reset_on_focus_lost": false,
+                "focus_enabled": true,
+                "always_handle_pointer": true,
+                "always_listen_to_input": true,
+                "prevent_touch_input": false,
+                "consume_hover_events": true,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true,
+                    "ignore_input_scope": true,
+                    "consume_event": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.menu_ok",
+                    "mapping_type": "focused",
+                    "consume_event": true
+                  }
                 ],
-                "$default_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$hover_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$radio_toggle_group": true,
-                "$toggle_group_forced_index": 0,
-                "$toggle_group_default_selected": 0,
-                "$toggle_default_state": true
+                "property_bag": {
+                  "#toggle_state": true
+                },
+                "checked_control": "dv_checked",
+                "unchecked_control": "dv_unchecked",
+                "checked_hover_control": "dv_checked_hover",
+                "unchecked_hover_control": "dv_unchecked_hover",
+                "checked_locked_control": "dv_checked",
+                "unchecked_locked_control": "dv_unchecked",
+                "checked_locked_hover_control": "dv_checked",
+                "unchecked_locked_hover_control": "dv_unchecked",
+                "sound_name": "random.click",
+                "sound_volume": 1,
+                "sound_pitch": 1,
+                "controls": [
+                  {
+                    "dv_unchecked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.13,
+                              0.045,
+                              0.23
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Визуалы",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              0.79,
+                              0.47,
+                              1
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Визуалы",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_unchecked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.26,
+                              0.12,
+                              0.42
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Визуалы",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.83,
+                              0.5
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Визуалы",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
               }
             }
           ],
@@ -296,35 +817,299 @@
           ],
           "controls": [
             {
-              "toggle@common_toggles.dark_text_toggle": {
-                "$button_text": "Коды",
-                "$toggle_name": "dv_tabs",
-                "$toggle_view_binding_name": "dv_codes_state",
-                "$toggle_binding_type": "none",
-                "$default_text_color": [
-                  1,
-                  0.59,
-                  0.13
+              "dv_codes_state": {
+                "type": "toggle",
+                "size": [
+                  "100%",
+                  "100%"
                 ],
-                "$hover_text_color": [
-                  1,
-                  0.59,
-                  0.13
+                "toggle_name": "dv_tabs",
+                "toggle_default_state": false,
+                "radio_toggle_group": true,
+                "toggle_group_forced_index": 1,
+                "toggle_group_default_selected": 0,
+                "reset_on_focus_lost": false,
+                "focus_enabled": true,
+                "always_handle_pointer": true,
+                "always_listen_to_input": true,
+                "prevent_touch_input": false,
+                "consume_hover_events": true,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true,
+                    "ignore_input_scope": true,
+                    "consume_event": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.menu_ok",
+                    "mapping_type": "focused",
+                    "consume_event": true
+                  }
                 ],
-                "$default_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$hover_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$radio_toggle_group": true,
-                "$toggle_group_forced_index": 1,
-                "$toggle_group_default_selected": 0,
-                "$toggle_default_state": false
+                "property_bag": {
+                  "#toggle_state": false
+                },
+                "checked_control": "dv_checked",
+                "unchecked_control": "dv_unchecked",
+                "checked_hover_control": "dv_checked_hover",
+                "unchecked_hover_control": "dv_unchecked_hover",
+                "checked_locked_control": "dv_checked",
+                "unchecked_locked_control": "dv_unchecked",
+                "checked_locked_hover_control": "dv_checked",
+                "unchecked_locked_hover_control": "dv_unchecked",
+                "sound_name": "random.click",
+                "sound_volume": 1,
+                "sound_pitch": 1,
+                "controls": [
+                  {
+                    "dv_unchecked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.13,
+                              0.045,
+                              0.23
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Коды",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              0.79,
+                              0.47,
+                              1
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Коды",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_unchecked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.26,
+                              0.12,
+                              0.42
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Коды",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.83,
+                              0.5
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Коды",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
               }
             }
           ],
@@ -346,35 +1131,299 @@
           ],
           "controls": [
             {
-              "toggle@common_toggles.dark_text_toggle": {
-                "$button_text": "Настройки",
-                "$toggle_name": "dv_tabs",
-                "$toggle_view_binding_name": "dv_settings_state",
-                "$toggle_binding_type": "none",
-                "$default_text_color": [
-                  1,
-                  0.59,
-                  0.13
+              "dv_settings_state": {
+                "type": "toggle",
+                "size": [
+                  "100%",
+                  "100%"
                 ],
-                "$hover_text_color": [
-                  1,
-                  0.59,
-                  0.13
+                "toggle_name": "dv_tabs",
+                "toggle_default_state": false,
+                "radio_toggle_group": true,
+                "toggle_group_forced_index": 3,
+                "toggle_group_default_selected": 0,
+                "reset_on_focus_lost": false,
+                "focus_enabled": true,
+                "always_handle_pointer": true,
+                "always_listen_to_input": true,
+                "prevent_touch_input": false,
+                "consume_hover_events": true,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true,
+                    "ignore_input_scope": true,
+                    "consume_event": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.menu_ok",
+                    "mapping_type": "focused",
+                    "consume_event": true
+                  }
                 ],
-                "$default_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$hover_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$radio_toggle_group": true,
-                "$toggle_group_forced_index": 3,
-                "$toggle_group_default_selected": 0,
-                "$toggle_default_state": false
+                "property_bag": {
+                  "#toggle_state": false
+                },
+                "checked_control": "dv_checked",
+                "unchecked_control": "dv_unchecked",
+                "checked_hover_control": "dv_checked_hover",
+                "unchecked_hover_control": "dv_unchecked_hover",
+                "checked_locked_control": "dv_checked",
+                "unchecked_locked_control": "dv_unchecked",
+                "checked_locked_hover_control": "dv_checked",
+                "unchecked_locked_hover_control": "dv_unchecked",
+                "sound_name": "random.click",
+                "sound_volume": 1,
+                "sound_pitch": 1,
+                "controls": [
+                  {
+                    "dv_unchecked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.13,
+                              0.045,
+                              0.23
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Настройки",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              0.79,
+                              0.47,
+                              1
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Настройки",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_unchecked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.26,
+                              0.12,
+                              0.42
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Настройки",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.83,
+                              0.5
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Настройки",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
               }
             }
           ],
@@ -396,35 +1445,299 @@
           ],
           "controls": [
             {
-              "toggle@common_toggles.dark_text_toggle": {
-                "$button_text": "Scripts",
-                "$toggle_name": "dv_tabs",
-                "$toggle_view_binding_name": "dv_scripts_state",
-                "$toggle_binding_type": "none",
-                "$default_text_color": [
-                  1,
-                  0.59,
-                  0.13
+              "dv_scripts_state": {
+                "type": "toggle",
+                "size": [
+                  "100%",
+                  "100%"
                 ],
-                "$hover_text_color": [
-                  1,
-                  0.59,
-                  0.13
+                "toggle_name": "dv_tabs",
+                "toggle_default_state": false,
+                "radio_toggle_group": true,
+                "toggle_group_forced_index": 2,
+                "toggle_group_default_selected": 0,
+                "reset_on_focus_lost": false,
+                "focus_enabled": true,
+                "always_handle_pointer": true,
+                "always_listen_to_input": true,
+                "prevent_touch_input": false,
+                "consume_hover_events": true,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.menu_select",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true,
+                    "ignore_input_scope": true,
+                    "consume_event": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.menu_ok",
+                    "mapping_type": "focused",
+                    "consume_event": true
+                  }
                 ],
-                "$default_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$hover_checked_text_color": [
-                  0.73,
-                  0.42,
-                  1
-                ],
-                "$radio_toggle_group": true,
-                "$toggle_group_forced_index": 2,
-                "$toggle_group_default_selected": 0,
-                "$toggle_default_state": false
+                "property_bag": {
+                  "#toggle_state": false
+                },
+                "checked_control": "dv_checked",
+                "unchecked_control": "dv_unchecked",
+                "checked_hover_control": "dv_checked_hover",
+                "unchecked_hover_control": "dv_unchecked_hover",
+                "checked_locked_control": "dv_checked",
+                "unchecked_locked_control": "dv_unchecked",
+                "checked_locked_hover_control": "dv_checked",
+                "unchecked_locked_hover_control": "dv_unchecked",
+                "sound_name": "random.click",
+                "sound_volume": 1,
+                "sound_pitch": 1,
+                "controls": [
+                  {
+                    "dv_unchecked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.13,
+                              0.045,
+                              0.23
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Scripts",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              0.79,
+                              0.47,
+                              1
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Scripts",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_unchecked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.54,
+                              0.24,
+                              0.8
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.26,
+                              0.12,
+                              0.42
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Scripts",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.83,
+                              0.5
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "dv_checked_hover": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "controls": [
+                        {
+                          "outline": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "color": [
+                              0.9,
+                              0.43,
+                              0.22
+                            ],
+                            "alpha": 1,
+                            "layer": 1
+                          }
+                        },
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/White",
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "color": [
+                              0.31,
+                              0.12,
+                              0.36
+                            ],
+                            "alpha": 0.97,
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "caption": {
+                            "type": "label",
+                            "text": "Scripts",
+                            "localize": false,
+                            "text_alignment": "center",
+                            "color": [
+                              1,
+                              0.59,
+                              0.13
+                            ],
+                            "font_scale_factor": 0.8,
+                            "shadow": true,
+                            "size": [
+                              "100% - 2px",
+                              "100%"
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
               }
             }
           ],
@@ -480,35 +1793,299 @@
                 "layer": 5,
                 "controls": [
                   {
-                    "toggle@common_toggles.dark_text_toggle": {
-                      "$button_text": "Небо",
-                      "$toggle_name": "dv_gallery_tabs",
-                      "$toggle_view_binding_name": "dv_sky_page_selected",
-                      "$toggle_binding_type": "none",
-                      "$default_text_color": [
-                        0.88,
-                        0.77,
-                        1
+                    "dv_sky_page_selected": {
+                      "type": "toggle",
+                      "size": [
+                        "100%",
+                        "100%"
                       ],
-                      "$hover_text_color": [
-                        1,
-                        0.59,
-                        0.13
+                      "toggle_name": "dv_gallery_tabs",
+                      "toggle_default_state": true,
+                      "radio_toggle_group": true,
+                      "toggle_group_forced_index": 0,
+                      "toggle_group_default_selected": 0,
+                      "reset_on_focus_lost": false,
+                      "focus_enabled": true,
+                      "always_handle_pointer": true,
+                      "always_listen_to_input": true,
+                      "prevent_touch_input": false,
+                      "consume_hover_events": true,
+                      "button_mappings": [
+                        {
+                          "from_button_id": "button.menu_select",
+                          "to_button_id": "button.menu_select",
+                          "mapping_type": "pressed",
+                          "button_up_right_of_first_refusal": true,
+                          "ignore_input_scope": true,
+                          "consume_event": true
+                        },
+                        {
+                          "from_button_id": "button.menu_ok",
+                          "to_button_id": "button.menu_ok",
+                          "mapping_type": "focused",
+                          "consume_event": true
+                        }
                       ],
-                      "$default_checked_text_color": [
-                        1,
-                        0.59,
-                        0.13
-                      ],
-                      "$hover_checked_text_color": [
-                        1,
-                        0.59,
-                        0.13
-                      ],
-                      "$radio_toggle_group": true,
-                      "$toggle_group_forced_index": 0,
-                      "$toggle_group_default_selected": 0,
-                      "$toggle_default_state": true
+                      "property_bag": {
+                        "#toggle_state": true
+                      },
+                      "checked_control": "dv_checked",
+                      "unchecked_control": "dv_unchecked",
+                      "checked_hover_control": "dv_checked_hover",
+                      "unchecked_hover_control": "dv_unchecked_hover",
+                      "checked_locked_control": "dv_checked",
+                      "unchecked_locked_control": "dv_unchecked",
+                      "checked_locked_hover_control": "dv_checked",
+                      "unchecked_locked_hover_control": "dv_unchecked",
+                      "sound_name": "random.click",
+                      "sound_volume": 1,
+                      "sound_pitch": 1,
+                      "controls": [
+                        {
+                          "dv_unchecked": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.54,
+                                    0.24,
+                                    0.8
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.13,
+                                    0.045,
+                                    0.23
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Небо",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    0.79,
+                                    0.47,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_checked": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.9,
+                                    0.43,
+                                    0.22
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.31,
+                                    0.12,
+                                    0.36
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Небо",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_unchecked_hover": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.54,
+                                    0.24,
+                                    0.8
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.26,
+                                    0.12,
+                                    0.42
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Небо",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    1,
+                                    0.83,
+                                    0.5
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_checked_hover": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.9,
+                                    0.43,
+                                    0.22
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.31,
+                                    0.12,
+                                    0.36
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Небо",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
                     }
                   }
                 ]
@@ -530,35 +2107,299 @@
                 "layer": 5,
                 "controls": [
                   {
-                    "toggle@common_toggles.dark_text_toggle": {
-                      "$button_text": "Фон",
-                      "$toggle_name": "dv_gallery_tabs",
-                      "$toggle_view_binding_name": "dv_bg_page_selected",
-                      "$toggle_binding_type": "none",
-                      "$default_text_color": [
-                        0.88,
-                        0.77,
-                        1
+                    "dv_bg_page_selected": {
+                      "type": "toggle",
+                      "size": [
+                        "100%",
+                        "100%"
                       ],
-                      "$hover_text_color": [
-                        1,
-                        0.59,
-                        0.13
+                      "toggle_name": "dv_gallery_tabs",
+                      "toggle_default_state": false,
+                      "radio_toggle_group": true,
+                      "toggle_group_forced_index": 1,
+                      "toggle_group_default_selected": 0,
+                      "reset_on_focus_lost": false,
+                      "focus_enabled": true,
+                      "always_handle_pointer": true,
+                      "always_listen_to_input": true,
+                      "prevent_touch_input": false,
+                      "consume_hover_events": true,
+                      "button_mappings": [
+                        {
+                          "from_button_id": "button.menu_select",
+                          "to_button_id": "button.menu_select",
+                          "mapping_type": "pressed",
+                          "button_up_right_of_first_refusal": true,
+                          "ignore_input_scope": true,
+                          "consume_event": true
+                        },
+                        {
+                          "from_button_id": "button.menu_ok",
+                          "to_button_id": "button.menu_ok",
+                          "mapping_type": "focused",
+                          "consume_event": true
+                        }
                       ],
-                      "$default_checked_text_color": [
-                        1,
-                        0.59,
-                        0.13
-                      ],
-                      "$hover_checked_text_color": [
-                        1,
-                        0.59,
-                        0.13
-                      ],
-                      "$radio_toggle_group": true,
-                      "$toggle_group_forced_index": 1,
-                      "$toggle_group_default_selected": 0,
-                      "$toggle_default_state": false
+                      "property_bag": {
+                        "#toggle_state": false
+                      },
+                      "checked_control": "dv_checked",
+                      "unchecked_control": "dv_unchecked",
+                      "checked_hover_control": "dv_checked_hover",
+                      "unchecked_hover_control": "dv_unchecked_hover",
+                      "checked_locked_control": "dv_checked",
+                      "unchecked_locked_control": "dv_unchecked",
+                      "checked_locked_hover_control": "dv_checked",
+                      "unchecked_locked_hover_control": "dv_unchecked",
+                      "sound_name": "random.click",
+                      "sound_volume": 1,
+                      "sound_pitch": 1,
+                      "controls": [
+                        {
+                          "dv_unchecked": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.54,
+                                    0.24,
+                                    0.8
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.13,
+                                    0.045,
+                                    0.23
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Фон",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    0.79,
+                                    0.47,
+                                    1
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_checked": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.9,
+                                    0.43,
+                                    0.22
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.31,
+                                    0.12,
+                                    0.36
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Фон",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_unchecked_hover": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.54,
+                                    0.24,
+                                    0.8
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.26,
+                                    0.12,
+                                    0.42
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Фон",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    1,
+                                    0.83,
+                                    0.5
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "dv_checked_hover": {
+                            "type": "panel",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "controls": [
+                              {
+                                "outline": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "color": [
+                                    0.9,
+                                    0.43,
+                                    0.22
+                                  ],
+                                  "alpha": 1,
+                                  "layer": 1
+                                }
+                              },
+                              {
+                                "fill": {
+                                  "type": "image",
+                                  "texture": "textures/ui/White",
+                                  "size": [
+                                    "100% - 2px",
+                                    "100% - 2px"
+                                  ],
+                                  "color": [
+                                    0.31,
+                                    0.12,
+                                    0.36
+                                  ],
+                                  "alpha": 0.97,
+                                  "layer": 2
+                                }
+                              },
+                              {
+                                "caption": {
+                                  "type": "label",
+                                  "text": "Фон",
+                                  "localize": false,
+                                  "text_alignment": "center",
+                                  "color": [
+                                    1,
+                                    0.59,
+                                    0.13
+                                  ],
+                                  "font_scale_factor": 0.8,
+                                  "shadow": true,
+                                  "size": [
+                                    "100% - 2px",
+                                    "100%"
+                                  ],
+                                  "layer": 3
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
                     }
                   }
                 ]
@@ -1229,35 +3070,299 @@
                             "layer": 5,
                             "controls": [
                               {
-                                "toggle@common_toggles.dark_text_toggle": {
-                                  "$button_text": "Неон",
-                                  "$toggle_name": "dv_bg_pages",
-                                  "$toggle_view_binding_name": "dv_bg_page_0",
-                                  "$toggle_binding_type": "none",
-                                  "$default_text_color": [
-                                    0.88,
-                                    0.77,
-                                    1
+                                "dv_bg_page_0": {
+                                  "type": "toggle",
+                                  "size": [
+                                    "100%",
+                                    "100%"
                                   ],
-                                  "$hover_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
+                                  "toggle_name": "dv_bg_pages",
+                                  "toggle_default_state": true,
+                                  "radio_toggle_group": true,
+                                  "toggle_group_forced_index": 0,
+                                  "toggle_group_default_selected": 0,
+                                  "reset_on_focus_lost": false,
+                                  "focus_enabled": true,
+                                  "always_handle_pointer": true,
+                                  "always_listen_to_input": true,
+                                  "prevent_touch_input": false,
+                                  "consume_hover_events": true,
+                                  "button_mappings": [
+                                    {
+                                      "from_button_id": "button.menu_select",
+                                      "to_button_id": "button.menu_select",
+                                      "mapping_type": "pressed",
+                                      "button_up_right_of_first_refusal": true,
+                                      "ignore_input_scope": true,
+                                      "consume_event": true
+                                    },
+                                    {
+                                      "from_button_id": "button.menu_ok",
+                                      "to_button_id": "button.menu_ok",
+                                      "mapping_type": "focused",
+                                      "consume_event": true
+                                    }
                                   ],
-                                  "$default_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$hover_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$radio_toggle_group": true,
-                                  "$toggle_group_forced_index": 0,
-                                  "$toggle_group_default_selected": 0,
-                                  "$toggle_default_state": true
+                                  "property_bag": {
+                                    "#toggle_state": true
+                                  },
+                                  "checked_control": "dv_checked",
+                                  "unchecked_control": "dv_unchecked",
+                                  "checked_hover_control": "dv_checked_hover",
+                                  "unchecked_hover_control": "dv_unchecked_hover",
+                                  "checked_locked_control": "dv_checked",
+                                  "unchecked_locked_control": "dv_unchecked",
+                                  "checked_locked_hover_control": "dv_checked",
+                                  "unchecked_locked_hover_control": "dv_unchecked",
+                                  "sound_name": "random.click",
+                                  "sound_volume": 1,
+                                  "sound_pitch": 1,
+                                  "controls": [
+                                    {
+                                      "dv_unchecked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.13,
+                                                0.045,
+                                                0.23
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Неон",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                0.79,
+                                                0.47,
+                                                1
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Неон",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_unchecked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.26,
+                                                0.12,
+                                                0.42
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Неон",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.83,
+                                                0.5
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Неон",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             ]
@@ -1273,35 +3378,299 @@
                             "layer": 5,
                             "controls": [
                               {
-                                "toggle@common_toggles.dark_text_toggle": {
-                                  "$button_text": "Арт",
-                                  "$toggle_name": "dv_bg_pages",
-                                  "$toggle_view_binding_name": "dv_bg_page_1",
-                                  "$toggle_binding_type": "none",
-                                  "$default_text_color": [
-                                    0.88,
-                                    0.77,
-                                    1
+                                "dv_bg_page_1": {
+                                  "type": "toggle",
+                                  "size": [
+                                    "100%",
+                                    "100%"
                                   ],
-                                  "$hover_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
+                                  "toggle_name": "dv_bg_pages",
+                                  "toggle_default_state": false,
+                                  "radio_toggle_group": true,
+                                  "toggle_group_forced_index": 1,
+                                  "toggle_group_default_selected": 0,
+                                  "reset_on_focus_lost": false,
+                                  "focus_enabled": true,
+                                  "always_handle_pointer": true,
+                                  "always_listen_to_input": true,
+                                  "prevent_touch_input": false,
+                                  "consume_hover_events": true,
+                                  "button_mappings": [
+                                    {
+                                      "from_button_id": "button.menu_select",
+                                      "to_button_id": "button.menu_select",
+                                      "mapping_type": "pressed",
+                                      "button_up_right_of_first_refusal": true,
+                                      "ignore_input_scope": true,
+                                      "consume_event": true
+                                    },
+                                    {
+                                      "from_button_id": "button.menu_ok",
+                                      "to_button_id": "button.menu_ok",
+                                      "mapping_type": "focused",
+                                      "consume_event": true
+                                    }
                                   ],
-                                  "$default_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$hover_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$radio_toggle_group": true,
-                                  "$toggle_group_forced_index": 1,
-                                  "$toggle_group_default_selected": 0,
-                                  "$toggle_default_state": false
+                                  "property_bag": {
+                                    "#toggle_state": false
+                                  },
+                                  "checked_control": "dv_checked",
+                                  "unchecked_control": "dv_unchecked",
+                                  "checked_hover_control": "dv_checked_hover",
+                                  "unchecked_hover_control": "dv_unchecked_hover",
+                                  "checked_locked_control": "dv_checked",
+                                  "unchecked_locked_control": "dv_unchecked",
+                                  "checked_locked_hover_control": "dv_checked",
+                                  "unchecked_locked_hover_control": "dv_unchecked",
+                                  "sound_name": "random.click",
+                                  "sound_volume": 1,
+                                  "sound_pitch": 1,
+                                  "controls": [
+                                    {
+                                      "dv_unchecked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.13,
+                                                0.045,
+                                                0.23
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Арт",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                0.79,
+                                                0.47,
+                                                1
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Арт",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_unchecked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.26,
+                                                0.12,
+                                                0.42
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Арт",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.83,
+                                                0.5
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Арт",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             ]
@@ -1317,35 +3686,299 @@
                             "layer": 5,
                             "controls": [
                               {
-                                "toggle@common_toggles.dark_text_toggle": {
-                                  "$button_text": "Аля",
-                                  "$toggle_name": "dv_bg_pages",
-                                  "$toggle_view_binding_name": "dv_bg_page_2",
-                                  "$toggle_binding_type": "none",
-                                  "$default_text_color": [
-                                    0.88,
-                                    0.77,
-                                    1
+                                "dv_bg_page_2": {
+                                  "type": "toggle",
+                                  "size": [
+                                    "100%",
+                                    "100%"
                                   ],
-                                  "$hover_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
+                                  "toggle_name": "dv_bg_pages",
+                                  "toggle_default_state": false,
+                                  "radio_toggle_group": true,
+                                  "toggle_group_forced_index": 2,
+                                  "toggle_group_default_selected": 0,
+                                  "reset_on_focus_lost": false,
+                                  "focus_enabled": true,
+                                  "always_handle_pointer": true,
+                                  "always_listen_to_input": true,
+                                  "prevent_touch_input": false,
+                                  "consume_hover_events": true,
+                                  "button_mappings": [
+                                    {
+                                      "from_button_id": "button.menu_select",
+                                      "to_button_id": "button.menu_select",
+                                      "mapping_type": "pressed",
+                                      "button_up_right_of_first_refusal": true,
+                                      "ignore_input_scope": true,
+                                      "consume_event": true
+                                    },
+                                    {
+                                      "from_button_id": "button.menu_ok",
+                                      "to_button_id": "button.menu_ok",
+                                      "mapping_type": "focused",
+                                      "consume_event": true
+                                    }
                                   ],
-                                  "$default_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$hover_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$radio_toggle_group": true,
-                                  "$toggle_group_forced_index": 2,
-                                  "$toggle_group_default_selected": 0,
-                                  "$toggle_default_state": false
+                                  "property_bag": {
+                                    "#toggle_state": false
+                                  },
+                                  "checked_control": "dv_checked",
+                                  "unchecked_control": "dv_unchecked",
+                                  "checked_hover_control": "dv_checked_hover",
+                                  "unchecked_hover_control": "dv_unchecked_hover",
+                                  "checked_locked_control": "dv_checked",
+                                  "unchecked_locked_control": "dv_unchecked",
+                                  "checked_locked_hover_control": "dv_checked",
+                                  "unchecked_locked_hover_control": "dv_unchecked",
+                                  "sound_name": "random.click",
+                                  "sound_volume": 1,
+                                  "sound_pitch": 1,
+                                  "controls": [
+                                    {
+                                      "dv_unchecked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.13,
+                                                0.045,
+                                                0.23
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Аля",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                0.79,
+                                                0.47,
+                                                1
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Аля",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_unchecked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.26,
+                                                0.12,
+                                                0.42
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Аля",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.83,
+                                                0.5
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Аля",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             ]
@@ -1361,35 +3994,299 @@
                             "layer": 5,
                             "controls": [
                               {
-                                "toggle@common_toggles.dark_text_toggle": {
-                                  "$button_text": "Герои",
-                                  "$toggle_name": "dv_bg_pages",
-                                  "$toggle_view_binding_name": "dv_bg_page_3",
-                                  "$toggle_binding_type": "none",
-                                  "$default_text_color": [
-                                    0.88,
-                                    0.77,
-                                    1
+                                "dv_bg_page_3": {
+                                  "type": "toggle",
+                                  "size": [
+                                    "100%",
+                                    "100%"
                                   ],
-                                  "$hover_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
+                                  "toggle_name": "dv_bg_pages",
+                                  "toggle_default_state": false,
+                                  "radio_toggle_group": true,
+                                  "toggle_group_forced_index": 3,
+                                  "toggle_group_default_selected": 0,
+                                  "reset_on_focus_lost": false,
+                                  "focus_enabled": true,
+                                  "always_handle_pointer": true,
+                                  "always_listen_to_input": true,
+                                  "prevent_touch_input": false,
+                                  "consume_hover_events": true,
+                                  "button_mappings": [
+                                    {
+                                      "from_button_id": "button.menu_select",
+                                      "to_button_id": "button.menu_select",
+                                      "mapping_type": "pressed",
+                                      "button_up_right_of_first_refusal": true,
+                                      "ignore_input_scope": true,
+                                      "consume_event": true
+                                    },
+                                    {
+                                      "from_button_id": "button.menu_ok",
+                                      "to_button_id": "button.menu_ok",
+                                      "mapping_type": "focused",
+                                      "consume_event": true
+                                    }
                                   ],
-                                  "$default_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$hover_checked_text_color": [
-                                    1,
-                                    0.59,
-                                    0.13
-                                  ],
-                                  "$radio_toggle_group": true,
-                                  "$toggle_group_forced_index": 3,
-                                  "$toggle_group_default_selected": 0,
-                                  "$toggle_default_state": false
+                                  "property_bag": {
+                                    "#toggle_state": false
+                                  },
+                                  "checked_control": "dv_checked",
+                                  "unchecked_control": "dv_unchecked",
+                                  "checked_hover_control": "dv_checked_hover",
+                                  "unchecked_hover_control": "dv_unchecked_hover",
+                                  "checked_locked_control": "dv_checked",
+                                  "unchecked_locked_control": "dv_unchecked",
+                                  "checked_locked_hover_control": "dv_checked",
+                                  "unchecked_locked_hover_control": "dv_unchecked",
+                                  "sound_name": "random.click",
+                                  "sound_volume": 1,
+                                  "sound_pitch": 1,
+                                  "controls": [
+                                    {
+                                      "dv_unchecked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.13,
+                                                0.045,
+                                                0.23
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Герои",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                0.79,
+                                                0.47,
+                                                1
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Герои",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_unchecked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.54,
+                                                0.24,
+                                                0.8
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.26,
+                                                0.12,
+                                                0.42
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Герои",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.83,
+                                                0.5
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "dv_checked_hover": {
+                                        "type": "panel",
+                                        "size": [
+                                          "100%",
+                                          "100%"
+                                        ],
+                                        "controls": [
+                                          {
+                                            "outline": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "color": [
+                                                0.9,
+                                                0.43,
+                                                0.22
+                                              ],
+                                              "alpha": 1,
+                                              "layer": 1
+                                            }
+                                          },
+                                          {
+                                            "fill": {
+                                              "type": "image",
+                                              "texture": "textures/ui/White",
+                                              "size": [
+                                                "100% - 2px",
+                                                "100% - 2px"
+                                              ],
+                                              "color": [
+                                                0.31,
+                                                0.12,
+                                                0.36
+                                              ],
+                                              "alpha": 0.97,
+                                              "layer": 2
+                                            }
+                                          },
+                                          {
+                                            "caption": {
+                                              "type": "label",
+                                              "text": "Герои",
+                                              "localize": false,
+                                              "text_alignment": "center",
+                                              "color": [
+                                                1,
+                                                0.59,
+                                                0.13
+                                              ],
+                                              "font_scale_factor": 0.8,
+                                              "shadow": true,
+                                              "size": [
+                                                "100% - 2px",
+                                                "100%"
+                                              ],
+                                              "layer": 3
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
                                 }
                               }
                             ]
@@ -3791,13 +6688,17 @@
           ]
         }
       }
-    ]
+    ],
+    "always_handle_pointer": true,
+    "always_listen_to_input": true,
+    "prevent_touch_input": false,
+    "consume_hover_events": true
   },
   "root_panel": {
     "modifications": [
       {
         "array_name": "controls",
-        "operation": "insert_back",
+        "operation": "insert_front",
         "value": [
           {
             "dv_world_ui@hud.dv_world_ui": {}
