@@ -29,3 +29,7 @@ Removed DV from HUD input. Enter a world and open normal Settings once to try th
 
 ## v1.0.17 — Matching world loading background
 World-loading and conversion screen variants reuse the main-menu DV background through the native screen background slot. The centered logo, modal and smaller progress bar remain unchanged. Device rendering still needs verification.
+
+
+## v1.0.18 — PvP visuals
+Original purple critical and enchanted hit particles; low purple normal fire (including world fire); first-person shield scale 68% (third person unchanged); purple enchantment glint; original labeled potion textures for drinkable, splash and lingering variants present in the native item atlas. Base no-effect potions share their bottle texture. Potion strength and duration still use the native tooltip. The PvP tab describes active effects; no live texture switching. Test on a supported client after importing. Potion labels: SP = moveSpeed; SL = moveSlowdown; HS = digSpeed; FT = digSlowdown; ST = damageBoost; HE = heal; DM = harm; JP = jump; NA = confusion; RG = regeneration; RE = resistance; FR = fireResistance; WB = waterBreathing; IV = invisibility; BL = blindness; NV = nightVision; HU = hunger; WK = weakness; PS = poison; WT = wither; HB = healthBoost; AB = absorption; SA = saturation; LV = levitation; TM = turtleMaster; SF = slowFall; WC = windCharged; WV = weaving; OO = oozing; IN = infested; IC = freezing.

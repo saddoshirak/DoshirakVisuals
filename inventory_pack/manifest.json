@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals — Inventory Backgrounds v1.0.17",
+    "name": "DoshirakVisuals — Inventory Backgrounds v1.0.18",
     "description": "19 independent inventory background presets; enable above DoshirakVisuals",
     "uuid": "a5e94d21-7fc2-4cca-9fc5-bda00c61472f",
     "version": [
       1,
       0,
-      17
+      18
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        17
+        18
       ]
     }
   ],

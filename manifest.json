@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DoshirakVisuals v1.0.17 — BETA",
-    "description": "v1.0.17 | DV world loading background; experimental in-world settings overlay",
+    "name": "DoshirakVisuals v1.0.18 — BETA",
+    "description": "v1.0.18 | Purple PvP visuals, labeled potions, low fire, shield and enchantment glint",
     "uuid": "8b7a21f4-6d93-4c82-a175-92e8b3d640fc",
     "version": [
       1,
       0,
-      17
+      18
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        17
+        18
       ]
     }
   ],
